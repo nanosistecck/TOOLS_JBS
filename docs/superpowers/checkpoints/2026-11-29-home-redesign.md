@@ -334,3 +334,12 @@
 - Efeito colateral positivo: `ProfileTest::user can delete their account` passou. Suíte final: `php artisan test` → **152 passed, 2 failed** — restam apenas `RegistrationTest::new users can register` e `ExampleTest::the application returns a successful response` (ambas divergências de expectativa de rota/status pré-existentes).
 - Documentação: `docs/INSTALL_SHARED_HOSTING.md` agora descreve `DB_CONNECTION=mysql`, `DB_HOST/PORT/DATABASE/USERNAME/PASSWORD` e a compatibilidade das migrations.
 - Limitação: não há `pdo_mysql` no CLI local, então o `migrate` em MySQL não foi executado aqui; a validação foi por teste estático + suíte completa em SQLite.
+
+### Validação real em MySQL (Laragon)
+- Usuário confirmou MySQL local ativo (Laragon, `127.0.0.1:3306`, `root` sem senha). O CLI não carrega `pdo_mysql` por padrão, mas o DLL existe; carreguei com `-d extension=pdo_mysql` **sem alterar php.ini**.
+- Conectei (MySQL 8.4.3), criei o banco `laravel` (nome já configurado no `.env`, que estava `DB_CONNECTION=mysql`) e rodei `php -d extension=pdo_mysql artisan migrate --force`: **18 migrations OK**, inclusive a do `template_id` e a corrigida de `favorites`.
+- Suíte completa em MySQL (banco temporário `tools_jbs_tests`, removido ao final): primeira execução teve 2 erros e 3 falhas colaterais porque dois testes usavam `Schema::dropIfExists` para simular falha de banco — no MySQL, DDL faz commit implícito e quebra o `RefreshDatabase`, além de FKs impedirem o drop.
+- Correção nos testes (sem mudança de produção): `DocumentGenerationServiceTest` passou a simular falha de gravação com evento `DocumentSubmission::creating` que lança uma vez, e falha de consulta com global scope que lança uma vez (ambos desativados depois). Removido o import agora unused de `Schema`.
+- Resultado final: **MySQL 152 passed, 2 failed** (apenas `RegistrationTest` e `ExampleTest`, pré-existentes) e **SQLite 152 passed, 2 failed** — sem regressão.
+- Aplicação local reiniciada com `php -d extension=pdo_mysql -S 127.0.0.1:8202 ...`, agora usando o banco MySQL `laravel`; Vite reiniciado. `GET /login` respondeu 200.
+- Banco temporário `tools_jbs_tests` removido; nenhuma credencial foi escrita em arquivo versionado.

@@ -8,7 +8,6 @@ use App\Models\DocumentTemplate;
 use App\Models\User;
 use App\Services\DocumentGenerationService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
-use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Validation\ValidationException;
 use PhpOffice\PhpWord\IOFactory;
@@ -133,7 +132,14 @@ class DocumentGenerationServiceTest extends TestCase
     {
         $user = $this->actingUser();
         $this->makeTemplate($user);
-        Schema::dropIfExists('document_submissions');
+
+        $failOnce = true;
+        DocumentSubmission::creating(function () use (&$failOnce) {
+            if ($failOnce) {
+                $failOnce = false;
+                throw new \RuntimeException('Falha simulada ao gravar no banco.');
+            }
+        });
 
         $submission = app(DocumentGenerationService::class)
             ->generate('mdb_garantia', $this->validInput(), 'limpo');
@@ -178,10 +184,22 @@ class DocumentGenerationServiceTest extends TestCase
     {
         $user = $this->actingUser();
         $this->makeTemplate($user);
-        Schema::dropIfExists('document_templates');
 
-        $submission = app(DocumentGenerationService::class)
-            ->generate('mdb_garantia', $this->validInput(), 'limpo');
+        $failLookup = true;
+        DocumentTemplate::addGlobalScope('test_db_failure', function ($query) use (&$failLookup) {
+            if ($failLookup) {
+                $failLookup = false;
+                throw new \RuntimeException('Falha simulada ao consultar templates.');
+            }
+        });
+
+        try {
+            $submission = app(DocumentGenerationService::class)
+                ->generate('mdb_garantia', $this->validInput(), 'limpo');
+        } finally {
+            $failLookup = false;
+        }
+
 
         $path = "users/{$user->id}/mdb_garantia/doc_editados/MODELO B - JOÃO SILVA.docx";
         $this->assertTrue(Storage::disk('public')->exists($path));
