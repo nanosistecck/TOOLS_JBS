@@ -1,4 +1,0 @@
-[   14952ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
-[   14959ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
-[   15973ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
-[   16990ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1

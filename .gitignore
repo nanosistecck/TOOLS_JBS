@@ -16,3 +16,6 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+/.playwright-mcp
+/storage/*.sqlite
+/storage/app/*.sqlite

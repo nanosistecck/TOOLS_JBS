@@ -79,7 +79,7 @@ class CatalogMasterDataTest extends TestCase
         ];
     }
 
-    public function test_master_records_are_reused_and_history_is_preserved(): void
+    public function test_master_records_are_reused_and_duplicate_farm_is_replaced(): void
     {
         $user = $this->user();
         $this->makeTemplate($user);
@@ -92,7 +92,7 @@ class CatalogMasterDataTest extends TestCase
         $this->assertSame(1, Property::forUser($user->id)->count());
         $this->assertSame('JOÃO SILVA', Producer::forUser($user->id)->first()->name);
         $this->assertSame('FAZENDA A', Property::forUser($user->id)->first()->name);
-        $this->assertSame(2, DocumentSubmission::forUser($user->id)->count());
+        $this->assertSame(1, DocumentSubmission::forUser($user->id)->count());
     }
 
     public function test_foreign_ids_are_ignored(): void

@@ -1,2 +1,0 @@
-[     963ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://127.0.0.1:8011/login:1
-[    3547ms] [LOG] App pronto para funcionar offline! @ http://127.0.0.1:8011/build/assets/app-c0a1e9f7.js:303

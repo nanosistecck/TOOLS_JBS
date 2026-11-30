@@ -1,4 +1,0 @@
-[  151689ms] [LOG] Session ID: adac9b15-682d-4401-a1d8-67320a8b7257 @ https://res-1.cdn.office.net/files/odsp-web-prod_2026-10-02.006/wacodcowlhostwebpack.manifest/wacodcowlhostwebpack.js:162
-[  151689ms] [LOG] Time in UTC:  Sat, 28 Nov 2026 10:33:59 GMT @ https://res-1.cdn.office.net/files/odsp-web-prod_2026-10-02.006/wacodcowlhostwebpack.manifest/wacodcowlhostwebpack.js:162
-[  151809ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://res-1.cdn.office.net/files/odsp-web-prod_2026-10-02.006/wacodcowlhostwebpack.manifest/15.js:2
-[  151810ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://res-1.cdn.office.net/files/odsp-web-prod_2026-10-02.006/wacodcowlhostwebpack.manifest/15.js:2

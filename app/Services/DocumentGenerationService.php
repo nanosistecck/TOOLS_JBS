@@ -232,6 +232,20 @@ class DocumentGenerationService
                 }
                 unset($item);
 
+                $farm = $data['values']['nomeTerra'] ?? $data['values']['nomeFazenda']
+                    ?? $data['raw']['nomeTerra'] ?? $data['raw']['nomeFazenda'] ?? null;
+                $identity = DocumentSubmission::identityFor(
+                    $formType,
+                    (string) ($data['values']['nomeProdutor'] ?? ''),
+                    $farm
+                );
+
+                foreach (DocumentSubmission::forUser($userId)->where('form_type', $formType)->get() as $previous) {
+                    if ($previous->id !== $submission->id && $previous->identity() === $identity) {
+                        $previous->delete();
+                    }
+                }
+
                 return $submission;
             });
         } catch (\Throwable $e) {
