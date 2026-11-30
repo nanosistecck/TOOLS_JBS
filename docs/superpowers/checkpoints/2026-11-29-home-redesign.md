@@ -325,3 +325,12 @@
 - Suíte final: `php artisan test` → 148 passed, 3 failed (exatamente as preexistentes `RegistrationTest`, `ExampleTest`, `ProfileTest`/tabela `songs`).
 - Git: `git add -A`, commit `a0c0466` (`feat: preparar publicação, instalador seguro e dedupe de registros`), `git push origin HEAD` → `0280a53..a0c0466 HEAD -> main` concluído. `git status --short` vazio após o push.
 - Limitação: a hospedagem ainda precisa de `.env` com DB e `INSTALL_TOKEN` configurados; o instalador não imprime nem lê o conteúdo do `.env`, apenas cria o arquivo a partir de `.env.example` se ele não existir. Nenhuma credencial foi incluída no chat ou no repositório.
+
+### Ajuste — banco MySQL da hospedagem
+- Usuário confirmou que o banco da hospedagem será MySQL.
+- Bloqueio encontrado: `2024_02_26_000009_create_favorites_table.php` criava `song_id` com FK implícita para `songs`, mas **não existe migration para `songs`**. No MySQL o `migrate` falharia com “Cannot add foreign key constraint”; no SQLite a FK só causava erro ao apagar usuário (era uma das 3 falhas antigas).
+- Correção: `song_id` virou `unsignedBigInteger` sem FK (campo legado mantido; índice único `user_id`+`song_id` preservado). `AppServiceProvider::boot()` passou a chamar `Schema::defaultStringLength(191)` para índices `utf8mb4` em MySQL antigo.
+- Teste RED→GREEN: `tests/Feature/MysqlReadinessTest.php` (3 testes, 4 asserções) falhou antes e passou depois.
+- Efeito colateral positivo: `ProfileTest::user can delete their account` passou. Suíte final: `php artisan test` → **152 passed, 2 failed** — restam apenas `RegistrationTest::new users can register` e `ExampleTest::the application returns a successful response` (ambas divergências de expectativa de rota/status pré-existentes).
+- Documentação: `docs/INSTALL_SHARED_HOSTING.md` agora descreve `DB_CONNECTION=mysql`, `DB_HOST/PORT/DATABASE/USERNAME/PASSWORD` e a compatibilidade das migrations.
+- Limitação: não há `pdo_mysql` no CLI local, então o `migrate` em MySQL não foi executado aqui; a validação foi por teste estático + suíte completa em SQLite.

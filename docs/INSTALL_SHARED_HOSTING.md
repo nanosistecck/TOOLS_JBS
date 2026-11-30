@@ -12,6 +12,9 @@ O projeto usa SSH + Composer no servidor. O instalador web é apenas um atalho p
 
 1. Copie `.env.example` para `.env`.
 2. Configure `APP_URL`, `DB_*` e, se usar Google, `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` / `GOOGLE_REDIRECT_URI`.
+   - Use `DB_CONNECTION=mysql`, `DB_HOST`, `DB_PORT=3306`, `DB_DATABASE`, `DB_USERNAME` e `DB_PASSWORD` do painel da hospedagem.
+   - O projeto usa `utf8mb4` com tamanho padrão de string 191 para compatibilidade com MySQL antigo.
+   - As migrations não dependem mais da tabela `songs` (inexistente), então `migrate --force` funciona no MySQL.
 3. Gere um token aleatório de **no mínimo 16 caracteres** e coloque em `INSTALL_TOKEN` no `.env`. Exemplo (rode no SSH):
 
    ```bash

@@ -11,7 +11,9 @@ return new class extends Migration
         Schema::create('favorites', function (Blueprint $table) {
             $table->id();
             $table->foreignId('user_id')->constrained()->onDelete('cascade');
-            $table->foreignId('song_id')->constrained()->onDelete('cascade');
+            // Campo legado: a tabela songs não existe mais neste projeto.
+            // Sem foreign key para não quebrar migrate no MySQL.
+            $table->unsignedBigInteger('song_id');
             $table->timestamps();
 
             // Garante que um usuário não pode favoritar a mesma música duas vezes
