@@ -2,18 +2,24 @@
 
 namespace Tests\Feature;
 
-// use Illuminate\Foundation\Testing\RefreshDatabase;
+use App\Models\User;
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 class ExampleTest extends TestCase
 {
+    use RefreshDatabase;
+
     /**
      * A basic test example.
      */
     public function test_the_application_returns_a_successful_response(): void
     {
-        $response = $this->get('/');
+        // A home exige autenticação; a rota pública é /login.
+        $this->get('/')->assertRedirect('/login');
 
-        $response->assertStatus(200);
+        $this->actingAs(User::factory()->create())
+            ->get('/')
+            ->assertStatus(200);
     }
 }

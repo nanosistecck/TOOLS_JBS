@@ -343,3 +343,11 @@
 - Resultado final: **MySQL 152 passed, 2 failed** (apenas `RegistrationTest` e `ExampleTest`, pré-existentes) e **SQLite 152 passed, 2 failed** — sem regressão.
 - Aplicação local reiniciada com `php -d extension=pdo_mysql -S 127.0.0.1:8202 ...`, agora usando o banco MySQL `laravel`; Vite reiniciado. `GET /login` respondeu 200.
 - Banco temporário `tools_jbs_tests` removido; nenhuma credencial foi escrita em arquivo versionado.
+
+### Validação final — todos os testes verdes e smoke test
+- Usuário pediu para passar todos os testes e confirmar que nada foi prejudicado pela troca de banco.
+- Correção de dois testes desatualizados (não eram bugs de produção): `RegistrationTest` agora espera redirect para `route('register.sucess')` (comportamento real do `RegisteredUserController`); `ExampleTest` passou a usar `RefreshDatabase` + usuário autenticado e verifica `/` → 302 para `/login` quando guest e 200 quando autenticado.
+- Suíte final: **SQLite 154 passed (749 assertions), 0 failed** e **MySQL 154 passed (749 assertions), 0 failed** (banco temporário recriado e removido ao final).
+- Conexão MySQL verificada: PDO conectou na 8.4.3; `migrate:status` mostrou as 18 migrations como `Ran`; `artisan about --only=environment` funcionou. `db:show` pede `doctrine/dbal` (pacote opcional, não instalado) — não é falha de conexão.
+- Smoke test no browser autenticado contra o MySQL: `/`, `/documentos/historico`, `/editardoc`, `/declaracao-conformidade`, `/profile`, `/settings` carregaram com seus componentes Inertia, sem mensagens de erro no console. `/documentos/modelos` respondeu 403 para usuário sem permissão (comportamento esperado); após conceder `documents.templates.manage`, carregou `Pages/documents/Modelos` com as seções 01 e 02.
+- `npm run build` ✓ (avisos preexistentes). Ferramentas de teste e build seguem funcionando após a migração para MySQL.
