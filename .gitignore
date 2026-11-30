@@ -17,5 +17,6 @@ yarn-error.log
 /.idea
 /.vscode
 /.playwright-mcp
+/.serena
 /storage/*.sqlite
 /storage/app/*.sqlite
