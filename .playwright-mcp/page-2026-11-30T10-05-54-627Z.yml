@@ -1,0 +1,111 @@
+- generic [ref=f11e3]:
+  - generic [ref=f11e5]:
+    - status "Carregando Tools Forms" [ref=f11e6]:
+      - generic [aria-hidden] [ref=f11e11]: build
+    - paragraph [ref=f11e16]: Tools Forms
+    - paragraph [ref=f11e17]: Preparando ferramentas…
+  - generic:
+    - generic [ref=f11e18]:
+      - generic [ref=f11e19] [cursor=pointer]: close_small
+      - generic [ref=f11e21]:
+        - generic [ref=f11e22]:
+          - img "Foto de Perfil" [ref=f11e23]
+          - heading "Usuário Teste" [level=3] [ref=f11e24]
+          - paragraph [ref=f11e25]: teste@exemplo.com
+        - separator [ref=f11e26]
+        - generic [ref=f11e27]:
+          - link "edit_square Editar Perfil" [ref=f11e28] [cursor=pointer]:
+            - /url: /profile
+            - generic [ref=f11e29]: edit_square
+            - text: Editar Perfil
+          - generic [ref=f11e30]:
+            - generic [ref=f11e31]: logout
+            - text: Sair
+    - navigation "Navegação principal" [ref=f11e32]:
+      - generic [ref=f11e33]:
+        - link "Tools Forms PRO" [ref=f11e34] [cursor=pointer]:
+          - /url: http://localhost:8202/
+        - list [ref=f11e36]:
+          - listitem [ref=f11e37]:
+            - link "Inicio" [ref=f11e38] [cursor=pointer]:
+              - /url: http://localhost:8202/
+              - generic [aria-hidden] [ref=f11e39]: home
+          - listitem [ref=f11e41]:
+            - link "Documentos" [ref=f11e42] [cursor=pointer]:
+              - /url: http://localhost:8202/documentos/historico
+              - generic [aria-hidden] [ref=f11e43]: description
+        - button "Abrir menu do usuário" [ref=f11e45] [cursor=pointer]:
+          - img "Avatar do usuário" [ref=f11e46]
+  - main [ref=f11e47]:
+    - generic [ref=f11e49]:
+      - generic [ref=f11e50]:
+        - generic [ref=f11e51]:
+          - paragraph [ref=f11e52]: Documentos
+          - heading "Modelos" [level=1] [ref=f11e53]
+          - paragraph [ref=f11e54]: Envie novos modelos .docx, vincule à ferramenta e controle quais estão ativos.
+        - link "Voltar ao histórico" [ref=f11e56] [cursor=pointer]:
+          - /url: http://localhost:8202/documentos/historico
+      - generic [ref=f11e57]:
+        - generic [ref=f11e60]:
+          - generic [ref=f11e61]:
+            - generic [ref=f11e62]: "01"
+            - generic [ref=f11e63]:
+              - heading "Enviar modelo" [level=2] [ref=f11e64]
+              - paragraph [ref=f11e65]: Arraste um ou vários .docx para o mesmo modelo.
+          - generic [ref=f11e66]:
+            - generic [aria-hidden] [ref=f11e67]: upload_file
+            - paragraph [ref=f11e68]: Solte os documentos aqui
+            - paragraph [ref=f11e69]: ou selecione um ou vários arquivos .docx / .dotx
+            - generic [ref=f11e70] [cursor=pointer]: Selecionar arquivo
+            - button "Selecionar arquivo" [ref=f11e71]
+          - generic [ref=f11e72]:
+            - generic [ref=f11e73]: Outros arquivos do modelo (opcional)
+            - button "Outros arquivos do modelo (opcional)" [ref=f11e74] [cursor=pointer]
+            - generic [ref=f11e75]: Todos serão preenchidos juntos ao gerar os documentos.
+          - generic [ref=f11e76]:
+            - generic [ref=f11e77]: Nome
+            - textbox "Nome" [ref=f11e78]
+          - generic [ref=f11e79]:
+            - generic [ref=f11e80]:
+              - generic [ref=f11e81]: Ferramenta
+              - combobox "Ferramenta" [ref=f11e82]:
+                - option "Modelo B / Carta de Garantia" [selected]
+                - option "Declaração de conformidade"
+            - generic [ref=f11e83]:
+              - generic [ref=f11e84]: Variante
+              - combobox "Variante" [ref=f11e85]: limpo
+              - generic [ref=f11e86]: Escolha uma variante existente ou digite uma nova.
+          - generic [ref=f11e87]: "Use marcadores ${nomeProdutor}, ${cpf}, etc."
+          - button "Enviar modelo" [ref=f11e89] [cursor=pointer]
+        - generic [ref=f11e92]:
+          - generic [ref=f11e93]:
+            - generic [ref=f11e94]: "02"
+            - generic [ref=f11e95]:
+              - heading "Modelos cadastrados (1)" [level=2] [ref=f11e96]
+              - paragraph [ref=f11e97]: Filtre por ferramenta para gerenciar rapidamente.
+          - generic [ref=f11e98]:
+            - button "Todos" [ref=f11e99] [cursor=pointer]
+            - button "Modelo B / Carta de Garantia" [ref=f11e100] [cursor=pointer]
+            - button "Declaração de conformidade" [ref=f11e101] [cursor=pointer]
+          - table [ref=f11e103]:
+            - rowgroup [ref=f11e104]:
+              - row [ref=f11e105]:
+                - columnheader "Nome" [ref=f11e106]
+                - columnheader "Arquivos" [ref=f11e107]
+                - columnheader "Ferramenta" [ref=f11e108]
+                - columnheader "Tags" [ref=f11e109]
+                - columnheader "Status" [ref=f11e110]
+                - columnheader "Ações" [ref=f11e111]
+            - rowgroup [ref=f11e112]:
+              - row [ref=f11e113]:
+                - cell "MODELO REAL TESTE" [ref=f11e114]
+                - cell "1" [ref=f11e115]
+                - cell "mdb_garantia / real" [ref=f11e117]
+                - cell "nomeProdutor, cpf, nomeTerra, municipio, diaAbate, dataAssinatura, numeroGTAs" [ref=f11e119]
+                - cell "Ativo" [ref=f11e120]
+                - cell [ref=f11e122]:
+                  - generic [ref=f11e123]:
+                    - link "Editar" [ref=f11e124] [cursor=pointer]:
+                      - /url: http://localhost:8202/documentos/modelos/7/editar
+                    - button "Desativar" [ref=f11e125] [cursor=pointer]
+                    - button "Excluir" [ref=f11e126] [cursor=pointer]

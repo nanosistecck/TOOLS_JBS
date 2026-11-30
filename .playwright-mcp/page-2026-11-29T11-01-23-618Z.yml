@@ -1,0 +1,59 @@
+- generic [ref=e26]:
+  - generic [ref=e28]:
+    - generic [ref=e29] [cursor=pointer]: close_small
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - img "Foto de Perfil" [ref=e33]
+        - heading "Usuário Teste" [level=3] [ref=e34]
+        - paragraph [ref=e35]: teste@exemplo.com
+      - separator [ref=e36]
+      - generic [ref=e37]:
+        - link "edit_square Editar Perfil" [ref=e38] [cursor=pointer]:
+          - /url: /profile
+          - generic [ref=e39]: edit_square
+          - text: Editar Perfil
+        - generic [ref=e40]:
+          - generic [ref=e41]: logout
+          - text: Sair
+  - generic:
+    - navigation [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]: Tools Forms PRO
+        - img "User Avatar" [ref=e49] [cursor=pointer]
+    - generic [ref=e50]:
+      - link "home Inicio" [ref=e51] [cursor=pointer]:
+        - /url: http://localhost:8202/
+        - generic [ref=e52]: home
+        - generic [ref=e53]: Inicio
+      - link "search Buscar" [ref=e54] [cursor=pointer]:
+        - /url: http://localhost:8202/search
+        - generic [ref=e55]: search
+        - generic [ref=e56]: Buscar
+      - link "description Documentos" [ref=e57] [cursor=pointer]:
+        - /url: http://localhost:8202/documentos/historico
+        - generic [ref=e58]: description
+        - generic [ref=e59]: Documentos
+      - link "more_horiz Mais" [ref=e60] [cursor=pointer]:
+        - /url: http://localhost:8202/more
+        - generic [ref=e61]: more_horiz
+        - generic [ref=e62]: Mais
+  - main [ref=e63]:
+    - generic [ref=e64]:
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - paragraph [ref=e67]: Tools Forms
+          - heading "Ferramentas" [level=1] [ref=e68]
+          - paragraph [ref=e69]: Automações para o seu escritório
+        - button "Ativar tema escuro" [active] [ref=e84] [cursor=pointer]:
+          - generic [aria-hidden] [ref=e71]: dark_mode
+      - region "Ferramentas disponíveis" [ref=e72]:
+        - link "Modelo B e Carta de Garantia Preencher documento Word automaticamente" [ref=e73] [cursor=pointer]:
+          - /url: http://localhost:8202/editardoc
+          - generic [ref=e74]: Modelo B e Carta de Garantia
+          - generic [ref=e75]: Preencher documento Word automaticamente
+        - link "DECLARAÇÃO DE CONFORMIDADE (NÃO TEM BRUCELOSE) Preencher documento Word automaticamente" [ref=e76] [cursor=pointer]:
+          - /url: http://localhost:8202/declaracao-conformidade
+          - generic [ref=e77]: DECLARAÇÃO DE CONFORMIDADE (NÃO TEM BRUCELOSE)
+          - generic [ref=e78]: Preencher documento Word automaticamente
+        - link "Nova ferramenta" [ref=e79] [cursor=pointer]:
+          - /url: /addferramenta

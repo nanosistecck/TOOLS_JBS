@@ -1,0 +1,1 @@
+import{_ as s,r as a,c as t,t as f,D as p,o as r}from"./app-98462c64.js";const l={__name:"LogoApp",props:{color:{type:String,default:"#ffffff"}},setup(o){const e=a("Laravel");return(_,c)=>(r(),t("div",{style:p({color:o.color||"#ffffff"}),class:"app-logo"},f(e.value?"Tools Forms PRO":"Tools Forms"),5))}},m=s(l,[["__scopeId","data-v-f0b25f69"]]);export{m as default};

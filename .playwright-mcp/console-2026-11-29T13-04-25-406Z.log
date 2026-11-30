@@ -1,0 +1,386 @@
+[    5404ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 3b1a09af10553f76c152faef836f6c78} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[    6870ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 3b1a09af10553f76c152faef836f6c78} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[  845537ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[  845548ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  846559ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  847594ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  848610ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  849623ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  850636ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  851653ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  852665ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  853679ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  854710ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  855732ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  856740ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  857761ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  858772ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  870261ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 0e08a74f787df4e940593d6a1cb60afe} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 1115452ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 1115459ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1116479ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1117492ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1118500ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1119513ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1120530ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1121539ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1122554ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1123578ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1124596ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1125621ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1126631ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1127654ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1144821ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 0e08a74f787df4e940593d6a1cb60afe} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 1860628ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 735894af69e21692cf89fb7f452a0d63} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 1935357ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 1935515ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1936574ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1937803ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1938886ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1940268ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1941312ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1942344ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1943410ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1944449ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1945523ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1946569ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1947585ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1948664ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1949693ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1950761ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1951872ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1953234ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1954283ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1955331ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1956363ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1957406ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1958469ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1959488ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1960660ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1961682ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1963238ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1964265ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1965326ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1966337ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1967352ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1968401ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1969414ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1970447ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1971459ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1972485ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1973493ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1974505ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1975523ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1976535ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1977544ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1978565ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1979593ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1980626ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1981642ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1982691ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1983718ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1984829ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1985849ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1987230ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1988262ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1989303ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1990387ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1991397ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1992414ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1993444ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1994495ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1995513ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1996538ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1997572ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1998580ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1999594ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2000646ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2001674ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2002711ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2003741ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2004758ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2005817ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2006843ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2007873ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2008893ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2009929ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2010976ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2012354ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2013401ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2014436ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2015459ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2016510ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2017593ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2018609ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2019704ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2020757ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2021768ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2022793ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2023812ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2024857ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2025925ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2072803ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 735894af69e21692cf89fb7f452a0d63} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 2417907ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: d775e247fbcd87e1c1fcee9c44dc54fc} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 2633150ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 2633159ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2634175ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2635194ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2636208ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2637225ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2638241ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2639252ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2640267ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2641282ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2642322ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2643329ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2644343ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2645367ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2646436ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2647454ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2648469ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2649478ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2650491ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2692665ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: d775e247fbcd87e1c1fcee9c44dc54fc} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 2935958ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 2935966ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2936975ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2937989ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2939003ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2940030ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2941048ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2942063ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2943082ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2944101ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2945112ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2946136ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2947154ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2948197ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2949219ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2950247ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2951260ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2952275ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2953294ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2954319ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2955334ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2989599ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: d775e247fbcd87e1c1fcee9c44dc54fc} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 3719592ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 3719651ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3720663ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3721673ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3722679ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3723686ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3724700ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3725766ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3726780ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3727800ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3728863ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3729877ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3730901ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3731920ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3732936ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3733945ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3734962ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3736009ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3781627ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 13bc1ab1c62df28aa5dd10ca113fdbb2} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 4705972ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 4705986ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4706997ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4708009ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4709024ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4710028ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4711039ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4712051ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4713067ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4714087ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4715099ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4716113ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4717128ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4718142ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4719151ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4737647ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 9f137d73ba7f8a397e587aedd36ed4b3} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 4851280ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 4851293ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4852330ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4853363ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4854406ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4855424ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4856454ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4857484ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4858493ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4859507ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4860514ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4861537ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4862560ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4863572ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4864597ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4865618ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4866695ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4867726ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4868757ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4891091ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 9f137d73ba7f8a397e587aedd36ed4b3} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 5686604ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 5686620ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5687631ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5688655ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5689673ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5690736ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5691749ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5692764ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5693783ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5694798ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5695807ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5696813ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5697825ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5698852ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5699869ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5700886ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5701899ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5718031ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: a1240b92ee26971b37952d5778aa74e8} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 7129125ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 7129226ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7130242ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7131260ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7132272ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7133292ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7134322ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7135346ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7136362ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7137372ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7138392ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7139409ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7140421ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7141492ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7142537ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7143566ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7144587ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7145614ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7146645ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7147657ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7181311ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: a58634dfb533c9f6a509548a20a3e9a0} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 7858949ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 7859011ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7860028ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7861040ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7862055ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7863061ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7864071ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7865083ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7866096ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7867125ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7868147ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7869155ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7870171ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7871188ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7872201ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7873214ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7899337ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: c794976e392e972a3270803864885cba} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 9528577ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 9528674ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9529704ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9530718ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9531737ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9532767ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9533785ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9534795ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9535827ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9536844ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9537852ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9538867ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9539881ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9540896ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9541946ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9543006ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9544026ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9545037ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9546058ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9547087ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9548115ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9549164ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 9575418ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: c5935b70c5f526b206887ef42889ad00} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[10974830ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[10974878ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10975888ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10976904ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10977918ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10978935ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10979947ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10980962ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10981976ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10982991ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10984005ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10985075ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10986109ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10987211ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10988264ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10989277ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10990291ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10991309ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11021498ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 7057174d373b7939fd4bbfe7232d41d2} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134

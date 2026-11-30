@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo de Abate</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 50px;
+        }
+        .container {
+            max-width: 400px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        input, button {
+            width: 100%;
+            margin-top: 10px;
+            padding: 10px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Calculadora de Abate</h2>
+        <label>Hora de Início:</label>
+        <input type="time" id="horaInicio">
+        
+        <label>Hora de Término:</label>
+        <input type="time" id="horaTermino">
+        
+        <label>Quantidade de Bois Abatidos:</label>
+        <input type="number" id="qtdBois" placeholder="Digite a quantidade">
+        
+        <button onclick="calcularAbate()">Calcular</button>
+        
+        <h3 id="resultado"></h3>
+    </div>
+
+    <script>
+        function calcularAbate() {
+            let inicio = document.getElementById("horaInicio").value;
+            let termino = document.getElementById("horaTermino").value;
+            let qtdBois = parseInt(document.getElementById("qtdBois").value);
+
+            if (!inicio || !termino || isNaN(qtdBois) || qtdBois <= 0) {
+                document.getElementById("resultado").innerText = "Preencha todos os campos corretamente!";
+                return;
+            }
+
+            let [horaI, minI] = inicio.split(":").map(Number);
+            let [horaT, minT] = termino.split(":").map(Number);
+            
+            let tempoInicio = horaI + minI / 60;
+            let tempoTermino = horaT + minT / 60;
+            let tempoTotal = tempoTermino - tempoInicio;
+
+            if (tempoTotal <= 0) {
+                document.getElementById("resultado").innerText = "O horário de término deve ser maior que o de início!";
+                return;
+            }
+            
+            let mediaBoisPorHora = qtdBois / tempoTotal;
+            
+            // Considerando 3 pausas de 20 minutos (total 60 minutos = 1 hora)
+            let tempoEfetivo = tempoTotal + 1;
+            let mediaComPausas = qtdBois / tempoEfetivo;
+            
+            document.getElementById("resultado").innerText = `Média exata: ${mediaBoisPorHora.toFixed(2)} bois por hora.\nMédia ajustada com pausas: ${mediaComPausas.toFixed(2)} bois por hora.`;
+        }
+    </script>
+</body>
+</html>

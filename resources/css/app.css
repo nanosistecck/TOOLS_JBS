@@ -1,0 +1,98 @@
+@import 'Scrollbar.css';
+@import 'fontes.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+@import 'Componentes/navbar.css';
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.title_supPage{
+position: relative;
+display: flex;
+align-items: center;
+font-size: 1.1rem;
+}
+
+.navbar .material-symbols-outlined{
+    margin-right: 10px;
+  
+ }
+
+/* ==========================================================================
+   Tema — tokens semânticos (identidade azul #003366 do projeto)
+   O tema é aplicado em <html data-theme>; páginas que ainda não adotaram
+   os tokens mantêm suas cores atuais. Ver checkpoint 2026-11-29.
+   ========================================================================== */
+:root,
+html[data-theme="light"] {
+    color-scheme: light;
+    --surface: #f3f6fb;
+    --surface-raised: #ffffff;
+    --surface-glass: rgba(255, 255, 255, 0.66);
+    --text: #10223b;
+    --text-muted: #4a5b73;
+    --accent: #003366;
+    --accent-strong: #004a8f;
+    --border: rgba(0, 51, 102, 0.16);
+    --shadow: 0 12px 32px rgba(9, 30, 66, 0.10);
+    --radius: 18px;
+    --space: 20px;
+    --glass-blur: 14px;
+    --focus: #0a58ca;
+    --nav-active: #ca3d12;
+    --error: #c62828;
+    --on-accent: #ffffff;
+}
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --surface: #0b1220;
+    --surface-raised: #111b2e;
+    --surface-glass: rgba(17, 27, 46, 0.62);
+    --text: #e8eef8;
+    --text-muted: #a9b8cd;
+    --accent: #7fb4ff;
+    --accent-strong: #a9cdff;
+    --border: rgba(166, 196, 235, 0.20);
+    --shadow: 0 16px 40px rgba(0, 0, 0, 0.38);
+    --radius: 18px;
+    --space: 20px;
+    --glass-blur: 14px;
+    --focus: #9cc4ff;
+    --nav-active: #ff8a5c;
+    --error: #ff8a8a;
+    --on-accent: #0b1220;
+}
+
+.glass-panel {
+    background: var(--surface-glass);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    backdrop-filter: blur(var(--glass-blur));
+}
+
+/* Fallback opaco: sem blur, o conteúdo continua legível. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .glass-panel {
+        background: var(--surface-raised);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

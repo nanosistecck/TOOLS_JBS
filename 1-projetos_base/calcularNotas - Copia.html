@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Notas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+        input, button {
+            margin: 10px;
+            padding: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2>Calculadora de Notas Fiscais</h2>
+    <label>Peso Total (kg): <input type="number" id="pesoTotal" step="0.001"></label><br>
+    <label>Total em Reais (R$): <input type="number" id="totalReais" step="0.01"></label><br>
+    
+    <h3>Notas</h3>
+    <div id="notasContainer">
+        <label>Nota 1 (R$): <input type="number" class="nota" step="0.01"></label><br>
+    </div>
+    <button onclick="adicionarNota()">Adicionar Nota</button>
+    <button onclick="calcular()">Calcular</button>
+    
+    <h3>Resultados</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Nota</th>
+                <th>Valor (R$)</th>
+                <th>Peso (kg)</th>
+                <th>Preço Unitário (R$)</th>
+            </tr>
+        </thead>
+        <tbody id="resultados"></tbody>
+    </table>
+    
+    <script>
+        let contadorNotas = 1;
+        function adicionarNota() {
+           /* if (contadorNotas >= 6) {
+                alert("Você pode adicionar no máximo 6 notas.");
+                return;
+            }*/
+            contadorNotas++;
+            let div = document.createElement("div");
+            div.innerHTML = `<label>Nota ${contadorNotas} (R$): <input type="number" class="nota" step="0.01"></label><br>`;
+            document.getElementById("notasContainer").appendChild(div);
+        }
+
+        function calcular() {
+            let pesoTotal = parseFloat(document.getElementById('pesoTotal').value);
+            let totalReais = parseFloat(document.getElementById('totalReais').value);
+            let notas = Array.from(document.getElementsByClassName('nota')).map(input => parseFloat(input.value) || 0);
+            
+            if (!pesoTotal || !totalReais || notas.every(n => n === 0)) {
+                alert('Preencha todos os campos corretamente!');
+                return;
+            }
+            
+            let resultados = document.getElementById("resultados");
+            resultados.innerHTML = "";
+            
+            notas.forEach((nota, index) => {
+                let fracaoNota = nota / totalReais;
+                let pesoNota = pesoTotal * fracaoNota;
+                pesoNota = pesoNota.toFixed(2);
+                let precoNota = (nota / pesoNota * 15);
+                precoNota = String(precoNota).replace('.', ',');
+
+                
+                
+                let row = `<tr>
+                    <td>Nota ${index + 1}</td>
+                   <td>${String(nota).replace('.', ',')}</td>
+                    <td>${String(pesoNota).replace('.', ',')}</td>
+                    <td>${precoNota}</td>
+                </tr>`;
+                
+                resultados.innerHTML += row;
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,370 @@
+[    1527ms] [WARNING] [Vue warn]: Failed to resolve component: center
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 3b1a09af10553f76c152faef836f6c78} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[    1543ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 3b1a09af10553f76c152faef836f6c78} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[    1673ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:8202/login:1
+[    3511ms] [WARNING] [Vue warn]: Failed to resolve component: center
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 3b1a09af10553f76c152faef836f6c78} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[    3515ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 3b1a09af10553f76c152faef836f6c78} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[    3693ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:8202/login:1
+[  319944ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 3b1a09af10553f76c152faef836f6c78, scrollRegions: Array(0)} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[  345867ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[  345872ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  346886ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  347891ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  348898ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  349903ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  350911ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  351916ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  352935ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  353954ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  354960ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  355968ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  369707ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 3b1a09af10553f76c152faef836f6c78} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[  386464ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 3b1a09af10553f76c152faef836f6c78} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[  400553ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 3b1a09af10553f76c152faef836f6c78} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[  500287ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[  500291ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  501297ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  502303ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  503320ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  504330ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  505344ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  506356ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  507375ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  508388ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  509414ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  510424ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  511447ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  512461ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[  528352ms] [WARNING] [Vue warn]: Property "appName" was accessed during render but is not defined on instance. 
+  at <LogoInicial> 
+  at <Login errors= {} auth= {user: null} ziggy= {url: http://localhost:8202, port: 8202, defaults: Array(0), routes: Object, location: http://localhost:8202/login}  ... > 
+  at <Inertia initialPage= {component: Auth/Login, props: Object, url: /login, version: 3b1a09af10553f76c152faef836f6c78} initialComponent= {__name: Login, props: Object, setup: , __hmrId: 893415c5, render: } resolveComponent=fn<r>  ... > 
+  at <App> @ http://[::1]:5173/node_modules/.vite/deps/chunk-VT7FWPCL.js?v=d69c67ce:2134
+[ 1389136ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 1389142ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1390157ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1391179ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1392210ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1393218ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1394232ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1395249ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1396259ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1397273ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1398281ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1399297ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1400309ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1401325ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1402339ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1659409ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 1659420ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1660433ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1661441ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1662461ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1663469ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1664483ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1665492ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1666511ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1667534ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1668552ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1669574ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1670588ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 1671608ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2482809ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 2482887ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2484076ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2485284ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2486330ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2487362ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2488401ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2489473ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2490525ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2491583ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2492614ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2493643ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2494660ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2495831ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2496979ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2498003ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2499070ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2500098ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2501153ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2502209ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2503260ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2504294ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2505353ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2506391ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2507480ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2508527ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2509575ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2510604ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2511647ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2512660ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2513701ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2514717ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2515742ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2516763ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2517782ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2518803ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2519826ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2520939ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2521967ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2522992ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2524110ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2525141ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2526207ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2527238ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2528257ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2529319ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2530353ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2531394ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2532428ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2533490ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2534539ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2535576ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2536597ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2537667ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2538748ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2539795ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2540889ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2541910ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2542993ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2544017ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2545103ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2546278ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2547349ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2548426ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2549471ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2550504ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2551538ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2552605ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2553665ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2554733ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2555764ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2556883ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2557920ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2558958ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2560020ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2561341ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2562400ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2563428ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2564458ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2565520ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2566541ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2567586ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2568614ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 2569657ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3177955ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 3177968ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3178995ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3180013ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3181025ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3182045ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3183072ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3184089ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3185112ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3186121ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3187131ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3188145ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3189158ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3190205ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3191227ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3192256ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3193282ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3194309ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3479883ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 3479900ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3480915ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3481932ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3482945ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3483988ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3485005ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3486025ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3487041ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3488053ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3489066ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3490091ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3491108ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3492146ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3493180ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3494204ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3495253ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3496281ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3497315ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3498346ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 3499359ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4263547ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 4263567ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4264586ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4265595ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4266606ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4267625ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4268640ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4269757ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4270765ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4271783ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4272871ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4273883ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4274898ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4275907ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4276920ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4277935ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4278951ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 4279964ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5249933ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 5249950ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5250967ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5251980ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5252995ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5254014ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5255025ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5256036ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5257053ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5258075ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5259087ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5260099ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5261114ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5262128ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5263139ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5395236ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 5395249ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5396286ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5397322ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5398359ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5399381ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5400407ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5401426ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5402435ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5403446ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5404461ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5405476ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5406515ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5407529ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5408551ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5409573ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5410649ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5411681ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 5412713ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6230562ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 6230572ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6231588ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6232605ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6233630ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6234694ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6235705ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6236720ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6237735ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6238751ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6239756ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6240770ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6241781ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6242806ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6243826ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6244839ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 6245852ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7673071ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 7673180ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7674195ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7675214ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7676228ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7677242ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7678277ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7679299ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7680322ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7681337ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7682357ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7683374ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7684389ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7685558ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7686573ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7687586ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7688612ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7689663ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7690695ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 7691707ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8402903ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[ 8402955ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8403969ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8404985ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8405994ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8407007ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8408026ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8409039ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8410052ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8411076ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8412099ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8413112ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8414126ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8415145ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8416155ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[ 8417169ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10072532ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[10072588ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10073616ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10074643ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10075693ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10076712ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10077732ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10078752ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10079797ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10080813ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10081823ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10082838ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10083851ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10084923ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10085964ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10087003ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10088029ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10089047ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10090077ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10091108ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10092138ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[10093165ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11518822ms] [LOG] [vite] server connection lost. polling for restart... @ http://[::1]:5173/@vite/client:288
+[11518856ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11519864ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11520877ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11521892ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11522908ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11523919ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11524933ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11525950ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11526965ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11527977ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11529029ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11530068ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11531167ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11532208ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11533216ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11534231ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1
+[11535244ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://[::1]:5173/:1

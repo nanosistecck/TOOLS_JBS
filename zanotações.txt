@@ -1,0 +1,3 @@
+cd domains/nanosistecck.com.br/public_html/ferramentasExternas
+
+composer require phpoffice/phpword

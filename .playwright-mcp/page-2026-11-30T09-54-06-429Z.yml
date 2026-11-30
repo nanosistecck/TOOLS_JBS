@@ -1,0 +1,105 @@
+- generic [ref=f8e3]:
+  - generic:
+    - generic [ref=f8e127]:
+      - generic [ref=f8e128] [cursor=pointer]: close_small
+      - generic [ref=f8e130]:
+        - generic [ref=f8e131]:
+          - img "Foto de Perfil" [ref=f8e132]
+          - heading "Usuário Teste" [level=3] [ref=f8e133]
+          - paragraph [ref=f8e134]: teste@exemplo.com
+        - separator [ref=f8e135]
+        - generic [ref=f8e136]:
+          - link "edit_square Editar Perfil" [ref=f8e137] [cursor=pointer]:
+            - /url: /profile
+            - generic [ref=f8e138]: edit_square
+            - text: Editar Perfil
+          - generic [ref=f8e139]:
+            - generic [ref=f8e140]: logout
+            - text: Sair
+    - generic:
+      - navigation [ref=f8e141]:
+        - generic [ref=f8e142]:
+          - generic [ref=f8e143]: Tools Forms PRO
+          - img "User Avatar" [ref=f8e148] [cursor=pointer]
+      - generic [ref=f8e149]:
+        - link "home Inicio" [ref=f8e150] [cursor=pointer]:
+          - /url: http://localhost:8202/
+          - generic [ref=f8e151]: home
+          - generic [ref=f8e152]: Inicio
+        - link "description Documentos" [ref=f8e153] [cursor=pointer]:
+          - /url: http://localhost:8202/documentos/historico
+          - generic [ref=f8e154]: description
+          - generic [ref=f8e155]: Documentos
+  - main [ref=f8e47]:
+    - generic [ref=f8e49]:
+      - generic [ref=f8e50]:
+        - generic [ref=f8e51]:
+          - paragraph [ref=f8e52]: Documentos
+          - heading "Modelos" [level=1] [ref=f8e53]
+          - paragraph [ref=f8e54]: Envie novos modelos .docx, vincule à ferramenta e controle quais estão ativos.
+        - link "Voltar ao histórico" [ref=f8e56] [cursor=pointer]:
+          - /url: http://localhost:8202/documentos/historico
+      - generic [ref=f8e57]:
+        - generic [ref=f8e60]:
+          - generic [ref=f8e61]:
+            - generic [ref=f8e62]: "01"
+            - generic [ref=f8e63]:
+              - heading "Enviar modelo" [level=2] [ref=f8e64]
+              - paragraph [ref=f8e65]: Arraste um ou vários .docx para o mesmo modelo.
+          - generic [ref=f8e66]:
+            - generic [aria-hidden] [ref=f8e67]: upload_file
+            - paragraph [ref=f8e68]: Solte os documentos aqui
+            - paragraph [ref=f8e69]: ou selecione um ou vários arquivos .docx / .dotx
+            - generic [ref=f8e70] [cursor=pointer]: Selecionar arquivo
+            - button "Selecionar arquivo" [ref=f8e71]
+          - generic [ref=f8e72]:
+            - generic [ref=f8e73]: Outros arquivos do modelo (opcional)
+            - button "Outros arquivos do modelo (opcional)" [ref=f8e74] [cursor=pointer]
+            - generic [ref=f8e75]: Todos serão preenchidos juntos ao gerar os documentos.
+          - generic [ref=f8e76]:
+            - generic [ref=f8e77]: Nome
+            - textbox "Nome" [ref=f8e78]
+          - generic [ref=f8e79]:
+            - generic [ref=f8e80]:
+              - generic [ref=f8e81]: Ferramenta
+              - combobox "Ferramenta" [ref=f8e82]:
+                - option "Modelo B / Carta de Garantia" [selected]
+                - option "Declaração de conformidade"
+            - generic [ref=f8e83]:
+              - generic [ref=f8e84]: Variante
+              - combobox "Variante" [ref=f8e85]: limpo
+              - generic [ref=f8e86]: Escolha uma variante existente ou digite uma nova.
+          - generic [ref=f8e87]: "Use marcadores ${nomeProdutor}, ${cpf}, etc."
+          - button "Enviar modelo" [ref=f8e89] [cursor=pointer]
+        - generic [ref=f8e92]:
+          - generic [ref=f8e93]:
+            - generic [ref=f8e94]: "02"
+            - generic [ref=f8e95]:
+              - heading "Modelos cadastrados (1)" [level=2] [ref=f8e96]
+              - paragraph [ref=f8e97]: Filtre por ferramenta para gerenciar rapidamente.
+          - generic [ref=f8e98]:
+            - button "Todos" [ref=f8e99] [cursor=pointer]
+            - button "Modelo B / Carta de Garantia" [ref=f8e100] [cursor=pointer]
+            - button "Declaração de conformidade" [ref=f8e101] [cursor=pointer]
+          - table [ref=f8e103]:
+            - rowgroup [ref=f8e104]:
+              - row [ref=f8e105]:
+                - columnheader "Nome" [ref=f8e106]
+                - columnheader "Arquivos" [ref=f8e107]
+                - columnheader "Ferramenta" [ref=f8e108]
+                - columnheader "Tags" [ref=f8e109]
+                - columnheader "Status" [ref=f8e110]
+                - columnheader "Ações" [ref=f8e111]
+            - rowgroup [ref=f8e112]:
+              - row [ref=f8e113]:
+                - cell "MODELO TESTE SEM CONFIG" [ref=f8e114]
+                - cell "1" [ref=f8e115]
+                - cell "mdb_garantia / minha-variante" [ref=f8e117]
+                - cell "nomeProdutor, cpf" [ref=f8e119]
+                - cell "Ativo" [ref=f8e120]
+                - cell [ref=f8e122]:
+                  - generic [ref=f8e123]:
+                    - link "Editar" [ref=f8e124] [cursor=pointer]:
+                      - /url: http://localhost:8202/documentos/modelos/6/editar
+                    - button "Desativar" [ref=f8e125] [cursor=pointer]
+                    - button "Excluir" [ref=f8e126] [cursor=pointer]
