@@ -18,7 +18,7 @@ import { createPinia } from 'pinia';
 
 import { registerSW } from 'virtual:pwa-register'; // <-- aqui entra o PWA!
 
-const appName = (import.meta.env.VITE_APP_NAME || 'Tools Forms').replace(/[_-]/g, ' ');
+const appName = 'Tools Forms';
 
 createInertiaApp({
     title: (title) => `${title} - ${appName}`,

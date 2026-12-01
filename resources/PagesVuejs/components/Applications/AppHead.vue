@@ -1,81 +1,35 @@
+<script setup>
+import { computed } from 'vue';
+import { Head, usePage } from '@inertiajs/vue3';
+
+const props = defineProps(['title', 'description', 'keywords', 'imageSrc', 'facebook', 'twitter']);
+const page = usePage();
+const site = computed(() => page.props.site || {});
+const fullTitle = computed(() => props.title || site.value.name || 'Tools Forms');
+const fullDescription = computed(() => props.description || site.value.description || 'Formulários, modelos Word e documentos para serviços administrativos.');
+const fullUrl = computed(() => {
+  const base = site.value.url || window.location.origin;
+  return new URL(page.url.split(/[?#]/)[0], base + '/').href;
+});
+const fullImageUrl = computed(() => props.imageSrc || new URL('/icons/tools-forms-512.png', site.value.url || window.location.origin).href);
+</script>
+
 <template>
-  <Head v-if="fullTitle" :title="fullTitle">
-    <link v-if="fullUrl" rel="canonical" :href="fullUrl">
-    <meta v-if="fullDescription" name="description" :content="fullDescription">
-    <meta v-if="fullKeywords" name="keywords" :content="fullKeywords">
-    <meta v-if="fullAuthor" name="author" :content="fullAuthor">
-    <!-- Facebook -->
-    <meta v-if="fullTitle && facebook" property="og:title" :content="fullTitle">
-    <meta v-if="fullDescription && facebook" property="og:description" :content="fullDescription">
-    <meta v-if="fullImageUrl && facebook" property="og:image" :content="fullImageUrl">
-    <meta v-if="fullUrl && facebook" property="og:url" :content="fullUrl">
-    <meta v-if="NameApp && facebook" property="og:site_name" :content="NameApp">
-    <meta v-if="typeWebSite && facebook" property="og:type" :content="typeWebSite">
-    <!-- Twitter -->
-    <meta v-if="twitterCard && twitter" name="twitter:card" :content="twitterCard">
-    <meta v-if="fullTitle && twitter" name="twitter:title" :content="fullTitle">
-    <meta v-if="fullDescription && twitter" name="twitter:description" :content="fullDescription">
-    <meta v-if="fullImageUrl && twitter" name="twitter:image" :content="fullImageUrl">
-    <!-- Config -->
-    <link v-if="iconRel" rel="icon" type="image/x-icon" :href="iconRel" />
-    <meta v-if="ColorScheme" name="color-scheme" :content="ColorScheme" />
-    <meta v-if="themeColor" name="theme-color" :content="themeColor" />
-    <meta v-if="isIOS && themeColor" name="apple-mobile-web-app-status-bar-style" :content="themeColor">
+  <Head :title="fullTitle">
+    <link head-key="canonical" rel="canonical" :href="fullUrl">
+    <meta head-key="description" name="description" :content="fullDescription">
+    <meta v-if="keywords" head-key="keywords" name="keywords" :content="keywords">
+    <meta head-key="author" name="author" content="Nanosistecck">
+    <meta head-key="og:title" property="og:title" :content="fullTitle">
+    <meta head-key="og:description" property="og:description" :content="fullDescription">
+    <meta head-key="og:image" property="og:image" :content="fullImageUrl">
+    <meta head-key="og:url" property="og:url" :content="fullUrl">
+    <meta head-key="og:site_name" property="og:site_name" content="Tools Forms">
+    <meta head-key="og:type" property="og:type" content="website">
+    <meta head-key="twitter:card" name="twitter:card" content="summary">
+    <meta head-key="twitter:title" name="twitter:title" :content="fullTitle">
+    <meta head-key="twitter:description" name="twitter:description" :content="fullDescription">
+    <meta head-key="twitter:image" name="twitter:image" :content="fullImageUrl">
     <slot />
   </Head>
 </template>
-
-<script setup>
-import { ref, computed } from 'vue';
-import { Head } from '@inertiajs/vue3';
-
-const { title, description, keywords, imageSrc, facebook, twitter } =
-  defineProps(['title', 'description', 'keywords', 'imageSrc', 'facebook', 'twitter']);
-
-// Valores padrão para as metatags
-const NameApp = ((import.meta.env.VITE_APP_NAME || 'Tools Forms').replace(/[_-]/g, ' '));
-const defaultTitle = 'Tools Forms';
-const defaultDescription = 'Letras de musicas, cifras e play nos videos';
-const defaultKeywords = 'Tocare, musicas, cifras, letras, videos';
-const defaultAuthor = 'Nanosistecck';
-const defaultImageUrl = '';
-const defaultUrl = window.location.href;
-const typeWebSite = 'app'; // website
-const twitterCard = ''; // summary_large_image
-
-// config
-const ColorScheme = "#fda543";
-const themeColor = "#fda543";
-const iconRel = "/Assets/image/logo/favicon.png";
-
-// Calcula os valores finais das metatags combinando com os valores padrão
-const fullTitle = title ? title : defaultTitle;
-const fullDescription = description ? description : defaultDescription;
-const fullKeywords = keywords ? keywords : defaultKeywords;
-const fullAuthor = defaultAuthor;
-const fullImageUrl = imageSrc ? imageSrc : defaultImageUrl;
-const fullUrl = defaultUrl;
-
-const userAgent = ref(navigator.userAgent);
-const isIOS = computed(() => /iPhone|iPad/i.test(userAgent.value));
-</script>
-
-
-<!--
-CHAMADA:
-
-<template>
-  <AppHead :title="title" :description="description" :keywords="keywords" :imageSrc="imageSrc" facebook="true" twitter="true" />
-  
-  /// cod ...
-</template>
-
-<script setup>
-import { ref } from 'vue';
-
-const title = ref('Título da Página');
-const description = ref('Descrição da Página');
-const keywords = ref('Palavras-chave, relevantes');
-const imageSrc = ref('link da imagem');
-</script>
--->

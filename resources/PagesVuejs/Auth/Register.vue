@@ -1,85 +1,61 @@
 <template>
-<AppHead title="Cadastrar nova conta" />
-<div class="container-fluid">
-  <div class="login-container">
-    <LogoInicial />
-
-    <!-- Login com Google -->
-    <button @click="loginWithGoogle" class="btn google-btn mb-3">
-      <img src="https://developers.google.com/identity/images/g-logo.png" alt="Google" width="20" />
-      Cadastrar com Google
-    </button>
-
-    <hr class="my-3" style="border-color: rgba(255,255,255,0.2);" />
-
-    <!-- Login Manual -->
-    <form @submit.prevent="submitLogin">
-        <div v-if="status" :class="['alert', status === 'success' ? 'alert-success' : 'alert-danger', 'alert-dismissible']" role="alert">
-          <center><div v-html="message"></div></center>
+  <AppHead title="Cadastrar nova conta" />
+  <div class="login-page">
+    <div class="login-card glass-panel">
+      <div class="login-brand">
+        <LogoInicial />
+        <p class="login-tagline">Crie sua conta para acessar as ferramentas e documentos.</p>
       </div>
-
-        <div v-if="aviso" :class="aviso ? 'alert alert-danger' : ''">
-            {{ aviso }}
-        </div>
-        <hr v-if="status || aviso" class="my-3" style="border-color: rgba(255,255,255,0.2);" />
-
-        <div class="input-group">
-        <i class="bi bi-person"></i>
-        <input v-model="form.name" type="text" class="form-control" placeholder="Seu nome" required />
-      </div>
-      <div class="input-group">
-        <i class="bi bi-envelope"></i>
-        <input v-model="form.email" @blur="validarEmail" type="email" class="form-control" placeholder="Email" required />
-      </div>
-
-
-
-      <div class="input-group">
-      <span><i class="bi bi-lock"></i></span>
-      <input
-        :type="showPassword ? 'text' : 'password'"
-        v-model="form.password"
-        class="form-control"
-        placeholder="Senha"
-        minlength="8" 
-        title="A senha deve ter no mínimo 8 caracteres"
-        required
-      />
-      <button class="btn" type="button" @click="togglePassword">
-        <i :class="showPassword ? 'bi bi-eye-slash' : 'bi bi-eye'"></i>
+      <button @click="loginWithGoogle" class="btn-docs google-btn" type="button">
+        <img src="https://developers.google.com/identity/images/g-logo.png" alt="" width="20" />
+        Cadastrar com Google
       </button>
+      <hr class="login-divider" />
+      <div v-if="status" :class="['docs-alert', status === 'success' ? 'docs-alert--success' : 'docs-alert--error']" role="alert">
+        <div v-html="message"></div>
+      </div>
+      <div v-if="aviso" class="docs-alert docs-alert--error" role="alert">{{ aviso }}</div>
+      <div v-if="Object.keys(form.errors).length" class="docs-alert docs-alert--error" role="alert">
+        <div v-for="(error, field) in form.errors" :key="field">{{ error }}</div>
+      </div>
+      <form @submit.prevent="submitLogin">
+      <div class="login-field">
+        <label class="visually-hidden" for="register-name">Seu nome</label>
+        <span class="login-icon" aria-hidden="true"><i class="bi bi-person"></i></span>
+        <input id="register-name" v-model="form.name" type="text" class="form-control" placeholder="Seu nome" autocomplete="name" required />
+      </div>
+      <div class="login-field">
+        <label class="visually-hidden" for="register-email">Email</label>
+        <span class="login-icon" aria-hidden="true"><i class="bi bi-envelope"></i></span>
+        <input id="register-email" v-model="form.email" type="email" class="form-control" placeholder="Email" autocomplete="email" @blur="validarEmail" required />
+      </div>
+      <div class="login-field">
+        <label class="visually-hidden" for="register-password">Senha</label>
+        <span class="login-icon" aria-hidden="true"><i class="bi bi-lock"></i></span>
+        <input id="register-password" v-model="form.password" :type="showPassword ? 'text' : 'password'" class="form-control" placeholder="Senha" autocomplete="new-password" minlength="8" title="A senha deve ter no mínimo 8 caracteres" required />
+        <button class="password-toggle" type="button" :aria-label="showPassword ? 'Ocultar senha' : 'Mostrar senha'" @click="togglePassword">
+          <i :class="showPassword ? 'bi bi-eye-slash' : 'bi bi-eye'" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="login-field">
+        <label class="visually-hidden" for="register-password_confirmation">Confirme a senha</label>
+        <span class="login-icon" aria-hidden="true"><i class="bi bi-lock"></i></span>
+        <input id="register-password_confirmation" v-model="form.password_confirmation" :type="showPassword_confirmation ? 'text' : 'password'" class="form-control" placeholder="Confirme a senha" autocomplete="new-password" minlength="8" title="A senha deve ter no mínimo 8 caracteres" required />
+        <button class="password-toggle" type="button" :aria-label="showPassword_confirmation ? 'Ocultar confirmação de senha' : 'Mostrar confirmação de senha'" @click="togglepassword_confirmation">
+          <i :class="showPassword_confirmation ? 'bi bi-eye-slash' : 'bi bi-eye'" aria-hidden="true"></i>
+        </button>
+      </div>
+        <button type="submit" class="btn-docs btn-docs--primary login-submit" :disabled="form.processing">{{ form.processing ? 'Criando conta…' : 'Criar conta' }}</button>
+      </form>
+      <div class="login-links">
+        <Link :href="route('login')">Voltar para o login</Link>
+        <span aria-hidden="true">|</span>
+        <Link :href="route('password.request')">Esqueci minha senha</Link>
+      </div>
+      <p class="text-center mt-3 mb-0"><a :href="route('site.about')">Sobre o Tools Forms</a></p>
     </div>
-
-    <div class="input-group">
-      <span><i class="bi bi-lock"></i></span>
-      <input
-        :type="showPassword_confirmation ? 'text' : 'password'"
-        v-model="form.password_confirmation"
-        class="form-control"
-        placeholder="Confirme a Senha"
-        minlength="8" 
-        title="A senha deve ter no mínimo 8 caracteres"
-        required
-      />
-      <button class="btn" type="button" @click="togglepassword_confirmation">
-        <i :class="showPassword_confirmation ? 'bi bi-eye-slash' : 'bi bi-eye'"></i>
-      </button>
-    </div>
-
-      <button type="submit" class="btn login-btn" >Criar conta</button>
-    </form>
-
-    <div class="link">
-            <Link :href="route('login')">Login</Link>
-        </div>
-
-         
-
   </div>
-</div>
 </template>
-
-
 
 <script setup>
 import { ref, watch } from 'vue';
@@ -156,108 +132,4 @@ const loginWithGoogle = () => {
 };
 </script>
 
-
-
-
-<style scoped>
-.link {
-    margin-top: 10px;
-    font-size: 14px;
-}
-
-.link a,Link {
-    color: aliceblue;
-    text-decoration: none;
-}
-.link a:hover,Link:hover{
-  color:#ffffff;  
-  text-decoration: underline;
-}
-
-.container-fluid{
-  font-family: 'Arial', sans-serif;
-  height: 99.98vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  overflow: hidden;
- background: 
-        linear-gradient(45deg, rgba(1, 74, 99, 0.9), rgba(2, 74, 111, 0.9)), 
-        url("/Assets/image/backgrounds/NOTAS-EN-MUSICA.png");
-    background-size: cover;
-    background-position: center;
-    color: white;
-}
-.login-container {
-  width: 100%;
-  max-width: 400px;
-  height: 99.98vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 2rem;
-  text-align: center;
-}
-.input-group {
-  background: rgba(255, 255, 255, 0.295);
-  border-radius: 8px;
-  padding: 10px;
-  display: flex;
-  align-items: center;
-  margin-bottom: 15px;
-}
-.input-group input, 
-.input-group input:focus {
-  background: transparent;
-  border: none;
-  color: white;
-  flex: 1;
-  font-size: 1.2rem;
-  padding: 5px;
-  outline: none;
-  
-}
-.input-group i {
-  color: #ffffff;
-  font-size: 1.5rem;
-  margin-right: 10px;
-}
-.form-control{
-  outline: none;
-  box-shadow: none;
-}
-.form-control::placeholder{
-  color: azure;
-}
-.login-btn {
-  background: #0b2441;
-  border: none;
-  border-radius: 8px;
-  padding: 15px;
-  color: white;
-  font-size: 1.3rem;
-  transition: 0.3s;
-  width: 100%;
-  margin-top: 10px;
-}
-.login-btn:hover {
-  background: #233446;
-}
-.google-btn {
-  background: white;
-  color: black;
-  border-radius: 8px;
-  padding: 15px;
-  font-size: 1.3rem;
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  margin-top: 10px;
-}
-.google-btn img {
-  width: 24px;
-}
-
-</style>
+<style scoped src="../../css/Componentes/auth.css"></style>

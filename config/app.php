@@ -55,7 +55,7 @@ return [
     |
     */
 
-    'url' => env('APP_URL', 'https://tools.nanosistecck.com.br/'),
+    'url' => env('APP_URL', 'https://tool.nanosistecck.com.br'),
 
     'asset_url' => env('ASSET_URL'),
 

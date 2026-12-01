@@ -8,6 +8,15 @@ use Inertia\Inertia;
 use App\Http\Controllers\Pages\index\HomeContollerRoutes;
 use App\Http\Controllers\EventController;
 
+Route::view('/sobre', 'site.about')->name('site.about');
+
+Route::get('/sitemap.xml', function () {
+    $location = htmlspecialchars(rtrim(config('app.url'), '/') . '/sobre', ENT_XML1 | ENT_QUOTES, 'UTF-8');
+
+    return response('<?xml version="1.0" encoding="UTF-8"?>' .
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>' .
+        $location . '</loc></url></urlset>', 200, ['Content-Type' => 'application/xml; charset=UTF-8']);
+})->name('site.sitemap');
 
 
 Route::middleware('auth')->group(function () {

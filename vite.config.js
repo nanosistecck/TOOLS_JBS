@@ -19,31 +19,27 @@ export default defineConfig({
     }),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'robots.txt', 'apple-touch-icon.png'],
+      includeAssets: ['icons/tools-forms.svg', 'robots.txt', 'icons/tools-forms-180.png'],
       manifest: {
-        name: 'Tocare Music',
-        short_name: 'Tocare',
-        description: 'Gerenciamento de bandas e eventos com PWA',
+        name: 'Tools Forms',
+        short_name: 'Tools Forms',
+        description: 'Formulários, modelos Word e documentos para serviços administrativos',
         theme_color: '#4a90e2',
         background_color: '#ffffff',
         display: 'standalone',
+        lang: 'pt-BR',
+        categories: ['business', 'productivity'],
         start_url: '/',
         icons: [
           {
-            src: 'pwa-192x192.png',
+            src: '/icons/tools-forms-192.png',
             sizes: '192x192',
             type: 'image/png'
           },
           {
-            src: 'pwa-512x512.png',
+            src: '/icons/tools-forms-512.png',
             sizes: '512x512',
             type: 'image/png'
-          },
-          {
-            src: 'pwa-512x512.png',
-            sizes: '512x512',
-            type: 'image/png',
-            purpose: 'any maskable'
           }
         ]
       },

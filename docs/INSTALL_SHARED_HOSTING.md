@@ -68,3 +68,29 @@ php artisan config:clear && php artisan cache:clear && php artisan route:clear &
 - O instalador nunca recebe comandos do usuário: apenas escolhe etapas de uma lista fixa.
 - Nenhum segredo é exibido na página.
 - Apague o instalador após o uso. Se não for usar, deixe `INSTALL_TOKEN=` vazio.
+
+## Identificação do site e classificação corporativa
+
+O domínio de produção informado é `https://tool.nanosistecck.com.br`. Configure no `.env`:
+
+```dotenv
+APP_NAME="Tools Forms"
+APP_URL=https://tool.nanosistecck.com.br
+VITE_APP_NAME="Tools Forms"
+```
+
+Após atualizar o código e `public/build/`, execute `php artisan optimize:clear`. Se usar cache de configuração, execute `php artisan config:cache` em seguida. As URLs canônicas e os dados estruturados usam `APP_URL`; não use o domínio principal nem o subdomínio `tools`.
+
+A página `/sobre` apresenta publicamente a finalidade real da aplicação, sem JavaScript ou login. O sitemap `/sitemap.xml` lista apenas essa apresentação. Login e telas da aplicação possuem `noindex`; as rotas e os documentos continuam protegidos por autenticação. `robots.txt` orienta robôs e não substitui as verificações de autorização.
+
+As meta tags `category` e `classification`, o Schema.org `BusinessApplication` e as categorias PWA `business`/`productivity` descrevem o produto. Eles **não atribuem uma categoria nos bancos dos filtros corporativos** e não garantem liberação nas políticas de uma empresa.
+
+Depois da publicação, consulte e, se necessário, solicite análise do domínio exato nos fornecedores:
+
+- Fortinet/FortiGuard: https://www.fortiguard.com/webfilter — consultar a URL e solicitar revisão da categoria. Procedimento oficial: https://community.fortinet.com/fortigate-3/technical-note-fortigate-fortiguard-webfilter-re-categorization-97756
+- Palo Alto Networks: https://urlfiltering.paloaltonetworks.com/ — consultar e usar “Request URL Category Change”, conforme as opções disponíveis. Procedimento oficial: https://docs.paloaltonetworks.com/advanced-url-filtering/administration/monitoring/request-to-change-the-category-for-a-url
+- Broadcom/Symantec: https://sitereview.symantec.com/ — consulta e revisão WebPulse. Procedimento oficial: https://knowledge.broadcom.com/external/article/167149/webpulse-site-review-request-process.html
+
+Texto factual sugerido para a análise: “Tools Forms is a web application for administrative and office productivity. Authenticated users fill forms, generate Word documents, manage their own document templates and consult their document history. Public service description: https://tool.nanosistecck.com.br/sobre. Suggested category: Business and Economy / Business Applications, according to the vendor taxonomy.”
+
+A categoria final é decidida pelo fornecedor. Identifique o produto e o motivo exato na tela de bloqueio da empresa; a equipe de TI pode avaliar uma exceção autorizada enquanto a análise estiver pendente. Nenhuma solicitação externa de categorização é enviada automaticamente pelo projeto.

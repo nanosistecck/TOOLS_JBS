@@ -1,2 +1,7 @@
 User-agent: *
-Disallow:
+Disallow: /storage/
+Disallow: /documentos/
+Disallow: /profile
+Disallow: /settings
+
+Sitemap: https://tool.nanosistecck.com.br/sitemap.xml

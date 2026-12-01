@@ -27,5 +27,8 @@ class RegistrationTest extends TestCase
 
         $this->assertAuthenticated();
         $response->assertRedirect(route('register.sucess'));
+        $this->get(route('register.sucess'))
+            ->assertOk()
+            ->assertInertia(fn ($page) => $page->component('Auth/RegisterSucess'));
     }
 }

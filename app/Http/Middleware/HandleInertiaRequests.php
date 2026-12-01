@@ -33,6 +33,11 @@ class HandleInertiaRequests extends Middleware
     {
         return [
             ...parent::share($request),
+            'site' => [
+                'name' => config('site.name'),
+                'description' => config('site.description'),
+                'url' => rtrim(config('app.url'), '/'),
+            ],
             'auth' => [
                 'user' => Auth::user() ? [
                     'id' => Auth::user()->id,

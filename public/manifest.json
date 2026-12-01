@@ -1,20 +1,28 @@
 {
-    "name": "Tocare Music",
-    "short_name": "Música",
+    "name": "Tools Forms",
+    "short_name": "Tools Forms",
     "start_url": "/",
     "display": "standalone",
     "background_color": "#ffffff",
     "theme_color": "#4DBA87",
     "icons": [
         {
-            "src": "Assets/image/icon/icon-192x192.png",
+            "src": "/icons/tools-forms-192.png",
             "sizes": "192x192",
-            "type": "image/png"
+            "type": "image/png",
+            "purpose": "any"
         },
         {
-            "src": "Assets/image/icon/icon-512x512.png",
+            "src": "/icons/tools-forms-512.png",
             "sizes": "512x512",
-            "type": "image/png"
+            "type": "image/png",
+            "purpose": "any"
         }
+    ],
+    "description": "Formulários, modelos Word e documentos para serviços administrativos",
+    "lang": "pt-BR",
+    "categories": [
+        "business",
+        "productivity"
     ]
 }
