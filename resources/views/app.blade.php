@@ -109,6 +109,13 @@
 </head>
 <body>
     @inertia
+
+     <!-- Texto visível apenas para robôs de categorização (Forcepoint/Firewalls) -->
+    <noscript>
+        <h1>Tools Forms - Plataforma Corporativa e Automação de Escritório</h1>
+        <p>Sistema empresarial (SaaS) desenvolvido pela Nanosistecck para gestão de formulários internos, documentos administrativos, fluxos de trabalho e produtividade corporativa.</p>
+    </noscript>
+    
     @include('AssetsGlobal/globalJs')
 </body>
 </html>
