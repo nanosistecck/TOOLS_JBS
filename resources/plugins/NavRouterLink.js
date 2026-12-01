@@ -3,10 +3,12 @@ const navoffRepeat = {
 };
 
 const documentos = { title: 'Documentos', route: 'documentos.historico', icon: 'description' };
+const modelos = { title: 'Modelos', route: 'documentos.modelos', icon: 'file_copy' };
 
 const NavRouterIndex = [
     navoffRepeat.inicio,
     documentos,
+    modelos,
 ];
 
 

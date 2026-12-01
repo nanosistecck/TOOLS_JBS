@@ -3,7 +3,6 @@
 namespace Tests\Feature;
 
 use App\Models\DocumentSubmission;
-use App\Models\Permission;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -46,16 +45,9 @@ class DocumentPolicyTest extends TestCase
         $this->assertFalse($other->can('update', $submission));
     }
 
-    public function test_manage_templates_requires_permission(): void
+    public function test_authenticated_user_can_manage_personal_templates_without_role(): void
     {
         $user = User::factory()->create();
-        $this->assertFalse($user->can('manageTemplates', DocumentSubmission::class));
-
-        $permission = Permission::firstOrCreate(['name' => 'documents.templates.manage']);
-        $role = \App\Models\Role::firstOrCreate(['name' => 'gestor-documentos']);
-        $role->permissions()->syncWithoutDetaching([$permission->id]);
-        $user->assignRole($role);
-
-        $this->assertTrue($user->fresh()->can('manageTemplates', DocumentSubmission::class));
+        $this->assertTrue($user->can('manageTemplates', DocumentSubmission::class));
     }
 }

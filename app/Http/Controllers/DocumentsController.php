@@ -47,7 +47,7 @@ class DocumentsController extends Controller
             'submissoes' => $submissoes,
             'status' => session('status'),
             'totalRegistros' => DocumentSubmission::forUser((int) auth()->id())->count(),
-            'canManage' => auth()->user()->hasPermission('documents.templates.manage'),
+            'canManage' => auth()->user()->can('manageTemplates', DocumentSubmission::class),
         ]);
     }
 

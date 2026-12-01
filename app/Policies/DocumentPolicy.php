@@ -29,6 +29,7 @@ class DocumentPolicy
 
     public function manageTemplates(User $user): bool
     {
-        return $user->hasPermission('documents.templates.manage');
+        // Os modelos são pessoais; a propriedade é verificada no controller.
+        return $user->exists;
     }
 }

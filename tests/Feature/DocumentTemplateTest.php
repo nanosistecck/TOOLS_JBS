@@ -99,14 +99,20 @@ class DocumentTemplateTest extends TestCase
         $this->assertSame(1, DocumentTemplate::withTrashed()->where('user_id', $user->id)->count());
     }
 
-    public function test_only_permission_holder_can_manage(): void
+    public function test_authenticated_user_can_manage_without_special_permission(): void
     {
         $this->actingAs(User::factory()->create());
-        $this->get(route('documentos.modelos'))->assertForbidden();
-        $this->post(route('documentos.modelos.store'), [])->assertForbidden();
-
-        $this->userWithPermission();
         $this->get(route('documentos.modelos'))->assertOk();
+        $this->post(route('documentos.modelos.store'), [])->assertSessionHasErrors(['name', 'file']);
+        $this->get(route('documentos.historico'))
+            ->assertOk()
+            ->assertInertia(fn ($page) => $page->where('canManage', true));
+    }
+
+    public function test_guests_must_login_to_manage_templates(): void
+    {
+        $this->get(route('documentos.modelos'))->assertRedirect(route('login'));
+        $this->post(route('documentos.modelos.store'), [])->assertRedirect(route('login'));
     }
 
     public function test_upload_rejects_non_docx(): void
@@ -123,9 +129,51 @@ class DocumentTemplateTest extends TestCase
         $this->assertSame(0, DocumentTemplate::count());
     }
 
+    public function test_user_only_lists_and_changes_own_templates(): void
+    {
+        $owner = User::factory()->create();
+        $other = User::factory()->create();
+        $template = DocumentTemplate::create([
+            'user_id' => $owner->id,
+            'uploaded_by' => $owner->id,
+            'name' => 'Modelo pessoal',
+            'slug' => 'modelo-pessoal',
+            'form_type' => 'mdb_garantia',
+            'variant' => 'limpo',
+            'file_path' => "users/{$owner->id}/modelo.docx",
+            'original_name' => 'modelo.docx',
+            'tags' => [],
+            'active' => true,
+        ]);
+
+        $this->actingAs($other);
+        $this->get(route('documentos.modelos'))
+            ->assertOk()
+            ->assertInertia(fn ($page) => $page->has('modelos', 0));
+        $this->get(route('documentos.modelos.editar', $template))->assertNotFound();
+        $this->put(route('documentos.modelos.update', $template), ['name' => 'Alterado'])->assertNotFound();
+        $this->post(route('documentos.modelos.toggle', $template))->assertNotFound();
+        $this->delete(route('documentos.modelos.destroy', $template))->assertNotFound();
+
+        $this->actingAs($owner);
+        $this->get(route('documentos.modelos'))
+            ->assertOk()
+            ->assertInertia(fn ($page) => $page->has('modelos', 1));
+        $this->get(route('documentos.modelos.editar', $template))->assertOk();
+        $this->put(route('documentos.modelos.update', $template), ['name' => 'Alterado'])
+            ->assertRedirect(route('documentos.modelos'));
+        $this->post(route('documentos.modelos.toggle', $template))
+            ->assertRedirect(route('documentos.modelos'));
+        $this->assertFalse($template->fresh()->active);
+        $this->delete(route('documentos.modelos.destroy', $template))
+            ->assertRedirect(route('documentos.modelos'));
+        $this->assertSoftDeleted($template);
+    }
+
     public function test_upload_registers_template(): void
     {
-        $user = $this->userWithPermission();
+        $user = User::factory()->create();
+        $this->actingAs($user);
 
         $this->post(route('documentos.modelos.store'), [
             'name' => 'MODELO NOVO',
