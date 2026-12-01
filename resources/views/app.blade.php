@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -10,22 +9,44 @@
     <title inertia>{{ config('app.name', 'Tools Forms - Micro SaaS para Escritórios') }}</title>
 
     <!-- ======================================================
-         🔥 SEO ESSENCIAL (FIXO)
+         🔥 SEO ESSENCIAL & CATEGORIZAÇÃO CORPORATIVA
     ======================================================= -->
     <meta name="title" content="Tools Forms - Micro SaaS para Escritórios">
     <meta name="description" content="Tools Forms é um micro SaaS em formato de Web App que oferece ferramentas inteligentes para serviços administrativos e de escritório, formulários automáticos, documentos, organização e produtividade corporativa.">
-    <meta name="keywords" content="micro saas, forms, escritório, automação, formulários online, produtividade, workflow, documentos, ferramentas corporativas, web app, serviços administrativos">
+    <meta name="keywords" content="micro saas, forms, escritório, automação, formulários online, produtividade, workflow, documentos, ferramentas corporativas, web app, serviços administrativos, business, enterprise">
 
     <meta name="application-name" content="Tools Forms">
-    <meta name="category" content="Business Software, Office Productivity">
-    <meta name="classification" content="Business, SaaS, Office Tools">
+    <meta name="category" content="Business, Information Technology, Office Productivity">
+    <meta name="classification" content="Business, SaaS, Office Tools, Corporate Software">
     <meta name="subject" content="Micro SaaS Web App para serviços de escritório">
-    <meta name="rating" content="safe for work">
+    <meta name="rating" content="general">
     <meta name="robots" content="index, follow">
+    <meta name="distribution" content="global">
+    <meta name="revisit-after" content="7 days">
 
     <meta name="author" content="Nanosistecck">
     <meta name="owner" content="Tools Forms">
     <meta name="copyright" content="2025 Tools Forms">
+    <link rel="canonical" href="https://nanosistecck.com.br">
+
+    <!-- ======================================================
+         🏢 DADOS ESTRUTURADOS (AJUDA ROBÔS DE FIREWALL A LER A CATEGORIA)
+    ======================================================= -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Tools Forms",
+      "url": "https://nanosistecck.com.br",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "Web App corporativo com ferramentas inteligentes para serviços administrativos, formulários automáticos e produtividade de escritório.",
+      "author": {
+        "@type": "Organization",
+        "name": "Nanosistecck"
+      }
+    }
+    </script>
 
     <!-- ======================================================
          🔵 OPEN GRAPH (FIXO)
@@ -34,8 +55,8 @@
     <meta property="og:title" content="Tools Forms - Micro SaaS para Escritórios">
     <meta property="og:description" content="Web App com ferramentas automatizadas para serviços de escritório: formulários, documentos, organização, produtividade e fluxos de trabalho.">
     <meta property="og:site_name" content="Tools Forms">
-    <meta property="og:url" content="https://toolsforms.com.br/">
-    <meta property="og:image" content="/pwa-512x512.png">
+    <meta property="og:url" content="https://nanosistecck.com.br">
+    <meta property="og:image" content="https://nanosistecck.com.brpwa-512x512.png">
 
     <!-- ======================================================
          🐦 TWITTER CARDS (FIXO)
@@ -43,7 +64,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Tools Forms - Micro SaaS para Escritórios">
     <meta name="twitter:description" content="Ferramentas e automações para serviços administrativos e escritório. Web App moderno e eficiente.">
-    <meta name="twitter:image" content="/pwa-512x512.png">
+    <meta name="twitter:image" content="https://nanosistecck.com.brpwa-512x512.png">
 
     <!-- ======================================================
          📱 PWA
@@ -81,10 +102,10 @@
         })();
     </script>
 
-    <!-- Scripts principais -->
+    <!-- Scripts principais @inertiaHead-->
     @routes
     @vite(['resources/js/config/app.js', "resources/PagesVuejs/{$page['component']}.vue"])
-    @inertiaHead
+    
 </head>
 <body>
     @inertia
