@@ -40,9 +40,9 @@ const UserModal = () => {
                 <b><LogoApp color="#333" /></b>
               </a>   
               <div class="user-menu">
-                <div class="user-avatar" @click="UserModal()">
-                    <img :src="users?.photo" alt="User Avatar" />
-                </div>
+                <button type="button" class="user-avatar" aria-label="Abrir menu do usuário" @click="UserModal()">
+                    <img :src="users?.photo" alt="Foto do perfil" />
+                </button>
               </div>
           </div>
 
@@ -75,24 +75,38 @@ const UserModal = () => {
 }
 
 /* Avatar */
+.TobnavBar .user-avatar {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.TobnavBar .user-avatar:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
 .TobnavBar .user-avatar img {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  border: 2px solid white;
+  border: 2px solid var(--border);
 }
 .TobnavBar .navbar{
     width: 100vw;
-    background-color: #dedede;
+    background-color: var(--surface-raised);
     overflow: auto;
     position: fixed !important;
     z-index: 1000;
     top: -1px;
-    border-bottom: 1px solid #e5e3e3;
+    border-bottom: 1px solid var(--border);
     display: flex;
-    color: #333;
+    color: var(--text);
 
   }
+.TobnavBar .navbar .app-logo { color: var(--text) !important; }
 .TobnavBar .navbar span{
         margin-right: 10px;
         padding: 5px;

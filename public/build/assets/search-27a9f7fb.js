@@ -1,0 +1,1 @@
+import{r as a,c as r,a as t,b as s,f as c,F as l,o as p}from"./app-693e9be5.js";const _={class:"indexSearch"},i={__name:"search",setup(d){return(u,e)=>{const o=a("AppHead"),n=a("LayoutIndexPages");return p(),r(l,null,[t(o,{title:"Pesquisar"}),s("div",_,[t(n,null,{default:c(()=>e[0]||(e[0]=[s("h1",null,"Search",-1)])),_:1})])],64)}}};export{i as default};

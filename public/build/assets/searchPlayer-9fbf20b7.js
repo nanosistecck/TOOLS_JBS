@@ -1,0 +1,1 @@
+import{_ as r,r as a,c,a as t,b as o,f as l,F as _,o as d}from"./app-693e9be5.js";const p={},i={class:"searchPlayer"};function u(f,e){const n=a("AppHead"),s=a("LayoutIndexPlayer");return d(),c(_,null,[t(n,{title:"Minha Biblioteca"}),o("div",i,[t(s,null,{default:l(()=>e[0]||(e[0]=[o("h1",null,"search Player",-1)])),_:1})])],64)}const y=r(p,[["render",u]]);export{y as default};
