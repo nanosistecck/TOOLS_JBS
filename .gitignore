@@ -20,3 +20,6 @@ yarn-error.log
 /.serena
 /storage/*.sqlite
 /storage/app/*.sqlite
+
+# scratch de execucao de planos
+.superpowers/
