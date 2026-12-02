@@ -150,7 +150,8 @@ class MultipleTemplateFilesTest extends TestCase
         $this->assertStringContainsString('multiple', $source);
         $this->assertStringContainsString('upload.files', $source);
         $this->assertStringContainsString('aoSelecionarArquivos($event, edicao)', $source);
-        $this->assertStringContainsString('documentos.modelos.arquivos.destroy', $source);
+        // A rota agora é montada pelo helper url(), que alterna entre o contexto pessoal e o administrativo.
+        $this->assertStringContainsString("url('arquivos.destroy'", $source);
     }
 
     public function test_file_removal_requires_template_owner(): void

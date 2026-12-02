@@ -58,6 +58,26 @@ php artisan storage:link
 php artisan config:clear && php artisan cache:clear && php artisan route:clear && php artisan view:clear
 ```
 
+## 4.1. Usuário master
+
+A área **Administração → Usuários** (`/admin/usuarios`) permite que o master gerencie os modelos `.docx` de qualquer usuário. Ela só aparece no menu e só responde para quem tem a flag `users.is_master`.
+
+- Em instalação nova a tabela `users` nasce vazia e o **primeiro usuário cadastrado** vira master automaticamente.
+- Em banco já existente, a migration promove o usuário de menor `id`.
+- Se todos perderem a flag master, novos cadastros continuam como usuários comuns. Recupere o acesso pelo comando abaixo ou diretamente no banco.
+- Para escolher outro master (e rebaixar o anterior), rode no SSH:
+
+```bash
+php artisan master:promote dono@exemplo.com
+```
+
+O comando falha com código 1 quando o email não existe. O SQL equivalente, sem credenciais:
+
+```sql
+UPDATE users SET is_master = 0 WHERE is_master = 1;
+UPDATE users SET is_master = 1 WHERE email = 'dono@exemplo.com';
+```
+
 ## 5. Permissões
 
 - `storage/` e `bootstrap/cache/` precisam ser graváveis pelo usuário do PHP.

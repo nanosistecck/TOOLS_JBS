@@ -15,7 +15,7 @@ class HomeNavigationTest extends TestCase
 
         $desktop = file_get_contents(resource_path('PagesVuejs/components/Navs/NavBarDesktop.vue'));
 
-        $this->assertStringContainsString('NavRouterIndex', $desktop);
+        $this->assertStringContainsString('navIndexFor', $desktop);
         $this->assertStringContainsString('route(Nav.route)', $desktop);
 
         // A classe d-lg-none só chega ao DOM se o componente tiver raiz única.

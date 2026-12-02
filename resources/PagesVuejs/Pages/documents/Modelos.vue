@@ -7,7 +7,15 @@ const props = defineProps({
     editando: { type: Object, default: null },
     form_types: { type: Array, default: () => [] },
     variant_options: { type: Object, default: () => ({}) },
+    alvo: { type: Object, default: null },
+    base_rota: { type: String, default: 'documentos.modelos' },
 });
+
+// Pessoal: documentos.modelos. Administrativo: admin.modelos com o usuário-alvo no primeiro parâmetro.
+const url = (sufixo = '', params = []) => route(
+    props.base_rota + (sufixo ? `.${sufixo}` : ''),
+    props.alvo ? [props.alvo.id, ...params] : params
+);
 
 const upload = useForm({
     name: '',
@@ -37,19 +45,22 @@ const modelosFiltrados = computed(() =>
 const variantesSugeridas = computed(() => props.variant_options[upload.form_type] ?? []);
 
 const enviarModelo = () => {
-    upload.post(route('documentos.modelos.store'), { forceFormData: true, preserveScroll: true });
+    upload.post(url('store'), { forceFormData: true, preserveScroll: true });
 };
 
 const salvarEdicao = () => {
-    edicao.put(route('documentos.modelos.update', props.editando.id), {
-        forceFormData: true,
-        preserveScroll: true,
-        onSuccess: () => router.visit(route('documentos.modelos')),
-    });
+    // O PHP não popula $_FILES em PUT; envia POST com _method=put para preservar os arquivos.
+    edicao
+        .transform((data) => ({ ...data, _method: 'put' }))
+        .post(url('update', [props.editando.id]), {
+            forceFormData: true,
+            preserveScroll: true,
+            onSuccess: () => router.visit(url()),
+        });
 };
 
 const alternar = (modelo) => {
-    router.post(route('documentos.modelos.toggle', modelo.id), {}, { preserveScroll: true });
+    router.post(url('toggle', [modelo.id]), {}, { preserveScroll: true });
 };
 
 const excluir = async (modelo) => {
@@ -67,7 +78,7 @@ const excluir = async (modelo) => {
         : window.confirm(`Excluir o modelo "${modelo.name}"?`);
 
     if (confirmado) {
-        router.delete(route('documentos.modelos.destroy', modelo.id), { preserveScroll: true });
+        router.delete(url('destroy', [modelo.id]), { preserveScroll: true });
     }
 };
 
@@ -86,7 +97,7 @@ const aoSelecionarArquivos = (event, formulario) => {
 };
 
 const removerArquivo = (arquivo) => {
-    router.delete(route('documentos.modelos.arquivos.destroy', [props.editando.id, arquivo.id]), {
+    router.delete(url('arquivos.destroy', [props.editando.id, arquivo.id]), {
         preserveScroll: true,
     });
 };
@@ -117,12 +128,17 @@ const aoSoltar = (event) => {
         <div class="container-fluid py-4">
             <header class="docs-header">
                 <div>
-                    <p class="docs-eyebrow">Documentos</p>
-                    <h1 class="docs-title mb-1">Modelos</h1>
-                    <p class="docs-subtitle mb-0">Envie novos modelos .docx, vincule à ferramenta e controle quais estão ativos.</p>
+                    <p class="docs-eyebrow">{{ alvo ? 'Administração' : 'Documentos' }}</p>
+                    <h1 class="docs-title mb-1">{{ alvo ? `Modelos de ${alvo.name}` : 'Modelos' }}</h1>
+                    <p class="docs-subtitle mb-0">
+                        {{ alvo
+                            ? `${alvo.email} — você está enviando e editando modelos em nome deste usuário.`
+                            : 'Envie novos modelos .docx, vincule à ferramenta e controle quais estão ativos.' }}
+                    </p>
                 </div>
                 <div class="docs-actions">
-                    <Link :href="route('documentos.historico')" class="btn-docs">Voltar ao histórico</Link>
+                    <Link v-if="alvo" :href="route('admin.usuarios.index')" class="btn-docs">Voltar aos usuários</Link>
+                    <Link v-else :href="route('documentos.historico')" class="btn-docs">Voltar ao histórico</Link>
                 </div>
             </header>
 
@@ -238,7 +254,7 @@ const aoSoltar = (event) => {
                             <input id="arquivosEdicao" type="file" accept=".docx,.dotx" multiple class="form-control"
                                    @change="aoSelecionarArquivos($event, edicao)">
                             <div class="docs-actions mt-3">
-                                <Link :href="route('documentos.modelos')" class="btn-docs">Cancelar</Link>
+                                <Link :href="url()" class="btn-docs">Cancelar</Link>
                                 <button type="submit" class="btn-docs btn-docs--primary" :disabled="edicao.processing">Salvar</button>
                             </div>
                         </div>
@@ -288,7 +304,7 @@ const aoSoltar = (event) => {
                                             </td>
                                             <td>
                                                 <div class="docs-actions justify-content-end">
-                                                    <Link :href="route('documentos.modelos.editar', modelo.id)" class="btn-docs btn-docs--sm">Editar</Link>
+                                                    <Link :href="url('editar', [modelo.id])" class="btn-docs btn-docs--sm">Editar</Link>
                                                     <button type="button" class="btn-docs btn-docs--sm" @click="alternar(modelo)">
                                                         {{ modelo.active ? 'Desativar' : 'Ativar' }}
                                                     </button>

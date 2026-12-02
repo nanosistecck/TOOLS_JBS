@@ -1,8 +1,12 @@
 <script setup>
-import { ref } from 'vue';
-import { NavRouterIndex } from '@resources/plugins/NavRouterLink.js';
+import { computed, ref } from 'vue';
+import { usePage } from '@inertiajs/vue3';
+import { navIndexFor } from '@resources/plugins/NavRouterLink.js';
 
 const RefUsernNavBar = ref(null);
+const page = usePage();
+
+const links = computed(() => navIndexFor(Boolean(page.props.auth?.user?.is_master)));
 
 const RefUserModal = ref(null);
 const ExecuteUserModal = () => {
@@ -11,7 +15,7 @@ const ExecuteUserModal = () => {
   }
 };
 
-const Active = (routeActive) => { if (route().current(routeActive)) return 'active'; }
+const Active = (Nav) => { if (route().current(Nav.match ?? Nav.route)) return 'active'; }
 
 </script>
 <template>
@@ -22,7 +26,7 @@ const Active = (routeActive) => { if (route().current(routeActive)) return 'acti
         <NavbarTop @chamarfuncao="ExecuteUserModal" />
 
         <div class="icon-bar">
-          <Link v-for="Nav in NavRouterIndex" :key="Nav" :href="route(Nav.route)" :class="Active(Nav.route)">
+          <Link v-for="Nav in links" :key="Nav.route" :href="route(Nav.route)" :class="Active(Nav)">
             <span class="material-symbols-outlined">{{ Nav.icon }}</span>
             <label>{{ Nav.title }}</label>
           </Link>

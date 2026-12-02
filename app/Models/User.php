@@ -42,12 +42,29 @@ class User extends Authenticatable
     protected $casts = [
         'email_verified_at' => 'datetime',
         'password' => 'hashed',
+        'is_master' => 'boolean',
     ];
+
+    protected static function booted(): void
+    {
+        // Apenas o primeiro cadastro pode iniciar a administração. Se a flag for
+        // removida depois, a recuperação deve ser explícita pelo dono do sistema.
+        static::created(function (User $user) {
+            if (! static::query()->whereKeyNot($user->id)->exists()) {
+                $user->forceFill(['is_master' => true])->saveQuietly();
+            }
+        });
+    }
 
     // Relacionamento many-to-many com roles
     public function roles()
     {
         return $this->belongsToMany(Role::class, 'user_role');
+    }
+
+    public function documentTemplates()
+    {
+        return $this->hasMany(DocumentTemplate::class);
     }
 
     // Método para verificar se o usuário tem uma permissão específica

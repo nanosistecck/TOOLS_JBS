@@ -1,16 +1,19 @@
 <script setup>
-import { ref } from 'vue';
-import { Link } from '@inertiajs/vue3';
-import { NavRouterIndex } from '@resources/plugins/NavRouterLink.js';
+import { computed, ref } from 'vue';
+import { Link, usePage } from '@inertiajs/vue3';
+import { navIndexFor } from '@resources/plugins/NavRouterLink.js';
 import { avatarUrl } from '@resources/plugins/DadosUser.js';
 
 const RefUserModal = ref(null);
+const page = usePage();
+
+const links = computed(() => navIndexFor(Boolean(page.props.auth?.user?.is_master)));
 
 const openUserModal = () => {
     RefUserModal.value?.ExecuteUserModal();
 };
 
-const Active = (routeName) => (route().current(routeName) ? 'active' : '');
+const Active = (Nav) => (route().current(Nav.match ?? Nav.route) ? 'active' : '');
 </script>
 
 <template>
@@ -24,10 +27,10 @@ const Active = (routeName) => (route().current(routeName) ? 'active' : '');
                 </Link>
 
                 <ul class="desktop-links">
-                    <li v-for="Nav in NavRouterIndex" :key="Nav.route">
+                    <li v-for="Nav in links" :key="Nav.route">
                         <Link
                             :href="route(Nav.route)"
-                            :class="['desktop-link', Active(Nav.route)]"
+                            :class="['desktop-link', Active(Nav)]"
                         >
                             <span class="material-symbols-outlined" aria-hidden="true">{{ Nav.icon }}</span>
                             <span>{{ Nav.title }}</span>

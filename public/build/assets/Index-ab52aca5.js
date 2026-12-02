@@ -1,0 +1,1 @@
+import{_ as n,c as o,b as t,g as r,o as c}from"./app-cd01f053.js";const s={};function a(d,e){return c(),o("div",null,e[0]||(e[0]=[t("h1",null,"inicio",-1),r(" index ")]))}const l=n(s,[["render",a]]);export{l as default};
