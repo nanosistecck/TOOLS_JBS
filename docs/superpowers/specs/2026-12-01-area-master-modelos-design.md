@@ -64,7 +64,7 @@ O master **não** precisa ver os documentos gerados nem o histórico de cada usu
 
 - Nova coluna `users.is_master` (`boolean`, default `false`, indexada não é necessária).
 - A migração promove **o usuário de menor `id`** (`orderBy('id')->first()`) quando nenhum master existe. Em banco vazio (testes, instalação nova) nada é promovido.
-- Como o instalador roda `migrate` antes de existir usuário, o cadastro resolve o bootstrap: o evento `User::created` promove o usuário recém-criado **se ainda não houver nenhum master**. Isso cumpre “o primeiro usuário cadastrado é master” em instalação nova, sem depender de SQL manual.
+- Como o instalador roda `migrate` antes de existir usuário, o cadastro resolve o bootstrap: o evento `User::created` promove o usuário recém-criado **somente se não houver outros usuários**. Se contas existentes perderem a flag master, novos cadastros não recebem privilégios; o dono recupera o acesso pelo comando ou banco. Isso cumpre “o primeiro usuário cadastrado é master” em instalação nova, sem depender de SQL manual.
 - Fail-closed: se nenhum usuário tiver a flag, ninguém acessa `/admin`.
 - Comando de operação `php artisan master:promote {email}`: promove o usuário do email e **rebaixa os demais** (garante um único dono), imprime apenas o email confirmado (sem senha/token) e falha com código ≠ 0 se o email não existir. É o caminho recomendado para o banco já existente.
 - Troca manual equivalente, documentada:

@@ -190,6 +190,55 @@ class AdminTemplatesTest extends TestCase
             ->assertNotFound();
     }
 
+    public function test_non_master_cannot_access_any_admin_template_action(): void
+    {
+        $this->master();
+        $owner = $this->owner();
+        $template = $this->templateFor($owner);
+        $file = DocumentTemplateFile::create([
+            'user_id' => $owner->id,
+            'template_id' => $template->id,
+            'file_path' => "users/{$owner->id}/anexo.docx",
+            'original_name' => 'anexo.docx',
+        ]);
+
+        $this->actingAs($owner);
+        $this->get(route('admin.modelos', $owner))->assertForbidden();
+        $this->get(route('admin.modelos.editar', [$owner, $template]))->assertForbidden();
+        $this->post(route('admin.modelos.store', $owner), [])->assertForbidden();
+        $this->put(route('admin.modelos.update', [$owner, $template]), [])->assertForbidden();
+        $this->post(route('admin.modelos.toggle', [$owner, $template]))->assertForbidden();
+        $this->delete(route('admin.modelos.destroy', [$owner, $template]))->assertForbidden();
+        $this->delete(route('admin.modelos.arquivos.destroy', [$owner, $template, $file]))->assertForbidden();
+        $this->assertFalse($template->fresh()->trashed());
+        $this->assertNotNull($file->fresh());
+    }
+
+    public function test_master_removes_only_files_belonging_to_selected_template(): void
+    {
+        $master = $this->master();
+        $owner = $this->owner();
+        $template = $this->templateFor($owner);
+        $other = $this->templateFor($owner, 'OUTRO');
+        $file = DocumentTemplateFile::create([
+            'user_id' => $owner->id,
+            'template_id' => $template->id,
+            'file_path' => "users/{$owner->id}/anexo.docx",
+            'original_name' => 'anexo.docx',
+        ]);
+        Storage::disk('public')->put($file->file_path, 'backup');
+
+        $this->actingAs($master);
+        $this->delete(route('admin.modelos.arquivos.destroy', [$owner, $other, $file]))->assertNotFound();
+        $this->assertNotNull($file->fresh());
+        $this->delete(route('admin.modelos.arquivos.destroy', [$owner, $template, $file]))
+            ->assertRedirect(route('admin.modelos', $owner));
+        $this->assertNull($file->fresh());
+        Storage::disk('public')->assertExists($file->file_path);
+        $this->actingAs($owner)->get(route('documentos.modelos'))
+            ->assertInertia(fn (Assert $page) => $page->has('modelos', 2));
+    }
+
     public function test_admin_screen_does_not_expose_submissions(): void
     {
         $master = $this->master();

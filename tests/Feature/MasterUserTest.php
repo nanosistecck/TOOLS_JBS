@@ -43,6 +43,18 @@ class MasterUserTest extends TestCase
         $this->assertFalse($first->fresh()->is_master);
     }
 
+    public function test_new_registration_cannot_claim_master_when_existing_users_have_no_master(): void
+    {
+        $existing = User::factory()->create();
+        $existing->forceFill(['is_master' => false])->save();
+
+        $newcomer = User::factory()->create();
+
+        $this->assertFalse($newcomer->fresh()->is_master);
+        $this->actingAs($newcomer)->get(route('admin.usuarios.index'))->assertForbidden();
+        $this->assertSame(0, User::where('is_master', true)->count());
+    }
+
     public function test_master_promote_command_fails_for_unknown_email(): void
     {
         User::factory()->create();

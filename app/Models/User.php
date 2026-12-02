@@ -47,9 +47,10 @@ class User extends Authenticatable
 
     protected static function booted(): void
     {
-        // O primeiro usuário cadastrado é o master; não sobrescreve um master existente.
+        // Apenas o primeiro cadastro pode iniciar a administração. Se a flag for
+        // removida depois, a recuperação deve ser explícita pelo dono do sistema.
         static::created(function (User $user) {
-            if (! static::query()->where('is_master', true)->exists()) {
+            if (! static::query()->whereKeyNot($user->id)->exists()) {
                 $user->forceFill(['is_master' => true])->saveQuietly();
             }
         });
