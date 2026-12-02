@@ -44,6 +44,7 @@ class HandleInertiaRequests extends Middleware
                     'name' => Auth::user()->name,
                     'avatar' => Auth::user()->avatar,
                     'email' => Auth::user()->email,
+                    'is_master' => (bool) Auth::user()->is_master,
                 ] : null,
             ],
             'ziggy' => fn() => [
