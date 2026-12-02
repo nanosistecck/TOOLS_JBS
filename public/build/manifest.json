@@ -20,7 +20,7 @@
     "css": [
       "assets/ForgotPassword-3ed562d6.css"
     ],
-    "file": "assets/ForgotPassword-554547cd.js",
+    "file": "assets/ForgotPassword-33020868.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -35,7 +35,7 @@
     "css": [
       "assets/Login-0c23ebf9.css"
     ],
-    "file": "assets/Login-da45cf6e.js",
+    "file": "assets/Login-1ebb9838.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -50,7 +50,7 @@
     "css": [
       "assets/Register-41bdda3c.css"
     ],
-    "file": "assets/Register-d5bccc8c.js",
+    "file": "assets/Register-476fa330.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -65,7 +65,7 @@
     "css": [
       "assets/RegisterSucess-f8105201.css"
     ],
-    "file": "assets/RegisterSucess-f91722be.js",
+    "file": "assets/RegisterSucess-13f2daca.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -80,7 +80,7 @@
     "css": [
       "assets/ResetPassword-ced1b0a4.css"
     ],
-    "file": "assets/ResetPassword-679ad8de.js",
+    "file": "assets/ResetPassword-9533f4cd.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -95,7 +95,7 @@
     "css": [
       "assets/Index-94554fc4.css"
     ],
-    "file": "assets/Index-fe830af6.js",
+    "file": "assets/Index-df545fe2.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -110,7 +110,7 @@
     "css": [
       "assets/Show copy-59d5928d.css"
     ],
-    "file": "assets/Show copy-9f4c2f81.js",
+    "file": "assets/Show copy-dcea4d28.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -125,7 +125,7 @@
     "css": [
       "assets/Show-8917385a.css"
     ],
-    "file": "assets/Show-4f3ed5d8.js",
+    "file": "assets/Show-f81f33bd.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -140,7 +140,7 @@
     "css": [
       "assets/Show-5770b747.css"
     ],
-    "file": "assets/Show-dc076da6.js",
+    "file": "assets/Show-89f9c594.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -155,7 +155,7 @@
     "css": [
       "assets/indexMore-25938b46.css"
     ],
-    "file": "assets/indexMore-bf57dec7.js",
+    "file": "assets/indexMore-14b2e9ac.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -170,7 +170,7 @@
     "css": [
       "assets/userProfile-abc7a582.css"
     ],
-    "file": "assets/userProfile-57f0186a.js",
+    "file": "assets/userProfile-01191e2e.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -178,7 +178,7 @@
     "src": "resources/PagesVuejs/Pages/Profile/userProfile.vue"
   },
   "resources/PagesVuejs/Pages/Search/search.vue": {
-    "file": "assets/search-84669ca1.js",
+    "file": "assets/search-5c7cb546.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -186,7 +186,7 @@
     "src": "resources/PagesVuejs/Pages/Search/search.vue"
   },
   "resources/PagesVuejs/Pages/Settings/FavoritesSettings.vue": {
-    "file": "assets/FavoritesSettings-45ba0740.js",
+    "file": "assets/FavoritesSettings-77d859fe.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -194,7 +194,7 @@
     "src": "resources/PagesVuejs/Pages/Settings/FavoritesSettings.vue"
   },
   "resources/PagesVuejs/Pages/Settings/SettingsIndex.vue": {
-    "file": "assets/SettingsIndex-388dc120.js",
+    "file": "assets/SettingsIndex-91a1f07e.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -202,7 +202,7 @@
     "src": "resources/PagesVuejs/Pages/Settings/SettingsIndex.vue"
   },
   "resources/PagesVuejs/Pages/about/about.vue": {
-    "file": "assets/about-6e86826a.js",
+    "file": "assets/about-58d3a71d.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -217,7 +217,7 @@
     "css": [
       "assets/Usuarios-2a42b6f1.css"
     ],
-    "file": "assets/Usuarios-62ff1519.js",
+    "file": "assets/Usuarios-44a1108f.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -232,7 +232,7 @@
     "css": [
       "assets/Detalhes-77dcd800.css"
     ],
-    "file": "assets/Detalhes-7c0846af.js",
+    "file": "assets/Detalhes-ee6ca04f.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -247,7 +247,7 @@
     "css": [
       "assets/Historico-f64ea0a2.css"
     ],
-    "file": "assets/Historico-d959c2a4.js",
+    "file": "assets/Historico-f646bbcf.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -262,7 +262,7 @@
     "css": [
       "assets/Modelos-c7568df0.css"
     ],
-    "file": "assets/Modelos-92058811.js",
+    "file": "assets/Modelos-5542fd63.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -277,7 +277,7 @@
     "css": [
       "assets/index-3ffce003.css"
     ],
-    "file": "assets/index-5db1bca4.js",
+    "file": "assets/index-8b0d165e.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -285,7 +285,7 @@
     "src": "resources/PagesVuejs/Pages/index/index.vue"
   },
   "resources/PagesVuejs/Pages/index/mainIndex.vue": {
-    "file": "assets/mainIndex-04c1a4ce.js",
+    "file": "assets/mainIndex-3dd43b1c.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -293,7 +293,7 @@
     "src": "resources/PagesVuejs/Pages/index/mainIndex.vue"
   },
   "resources/PagesVuejs/Pages/player/indexPlayer.vue": {
-    "file": "assets/indexPlayer-f4798b0b.js",
+    "file": "assets/indexPlayer-3dc434b3.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -301,7 +301,7 @@
     "src": "resources/PagesVuejs/Pages/player/indexPlayer.vue"
   },
   "resources/PagesVuejs/Pages/player/library.vue": {
-    "file": "assets/library-c1482a53.js",
+    "file": "assets/library-95d76492.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -309,7 +309,7 @@
     "src": "resources/PagesVuejs/Pages/player/library.vue"
   },
   "resources/PagesVuejs/Pages/player/searchPlayer.vue": {
-    "file": "assets/searchPlayer-46846ee9.js",
+    "file": "assets/searchPlayer-a892efe3.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -324,7 +324,7 @@
     "css": [
       "assets/conformidade-3291899d.css"
     ],
-    "file": "assets/conformidade-5b74ed78.js",
+    "file": "assets/conformidade-c0122acc.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -339,7 +339,7 @@
     "css": [
       "assets/conformidadeSavefile-9cd8dd09.css"
     ],
-    "file": "assets/conformidadeSavefile-bff35df8.js",
+    "file": "assets/conformidadeSavefile-7cb8b451.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -354,7 +354,7 @@
     "css": [
       "assets/index-0fd69cf8.css"
     ],
-    "file": "assets/index-594ef043.js",
+    "file": "assets/index-701d921c.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -369,7 +369,7 @@
     "css": [
       "assets/savefile-9c7a9c37.css"
     ],
-    "file": "assets/savefile-f876e557.js",
+    "file": "assets/savefile-7bd37eca.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -384,7 +384,7 @@
     "css": [
       "assets/index-f63fbb8a.css"
     ],
-    "file": "assets/index-9241be3e.js",
+    "file": "assets/index-7ec75a74.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -399,7 +399,7 @@
     "css": [
       "assets/savefile-2e3719b7.css"
     ],
-    "file": "assets/savefile-f58afdc8.js",
+    "file": "assets/savefile-c7932161.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -414,7 +414,7 @@
     "css": [
       "assets/Create-6d305532.css"
     ],
-    "file": "assets/Create-e394be8c.js",
+    "file": "assets/Create-ead4588a.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -422,7 +422,7 @@
     "src": "resources/PagesVuejs/Songs/Create.vue"
   },
   "resources/PagesVuejs/Songs/Index.vue": {
-    "file": "assets/Index-ab52aca5.js",
+    "file": "assets/Index-dd982efe.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -437,7 +437,7 @@
     "css": [
       "assets/Musica-3ee9a8d6.css"
     ],
-    "file": "assets/Musica-889b9fa4.js",
+    "file": "assets/Musica-19e28fc4.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -445,7 +445,7 @@
     "src": "resources/PagesVuejs/Songs/Musica.vue"
   },
   "resources/PagesVuejs/components/Applications/AppHead.vue": {
-    "file": "assets/AppHead-3da4d5eb.js",
+    "file": "assets/AppHead-beaea0e2.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -460,7 +460,7 @@
     "css": [
       "assets/CapaAbertura-58e188c9.css"
     ],
-    "file": "assets/CapaAbertura-a62827ea.js",
+    "file": "assets/CapaAbertura-8ad8e8ab.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -475,7 +475,7 @@
     "css": [
       "assets/Loading-4432a942.css"
     ],
-    "file": "assets/Loading-e4317f25.js",
+    "file": "assets/Loading-b9fb7fcb.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -490,7 +490,7 @@
     "css": [
       "assets/LoadingContainer-183f3466.css"
     ],
-    "file": "assets/LoadingContainer-c12b2cc8.js",
+    "file": "assets/LoadingContainer-c27d938a.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -505,7 +505,7 @@
     "css": [
       "assets/LoadingContainerDiv-2cffb49a.css"
     ],
-    "file": "assets/LoadingContainerDiv-af794919.js",
+    "file": "assets/LoadingContainerDiv-ed5893b6.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -520,7 +520,7 @@
     "css": [
       "assets/LogoApp-da11b6b3.css"
     ],
-    "file": "assets/LogoApp-9459def4.js",
+    "file": "assets/LogoApp-b8f004d2.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -535,7 +535,7 @@
     "css": [
       "assets/LogoInicial-96c69bd2.css"
     ],
-    "file": "assets/LogoInicial-bd76be9f.js",
+    "file": "assets/LogoInicial-7460e7a4.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -550,7 +550,7 @@
     "css": [
       "assets/SplashScreen-03aff59f.css"
     ],
-    "file": "assets/SplashScreen-7c196390.js",
+    "file": "assets/SplashScreen-2c6d0056.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -565,7 +565,7 @@
     "css": [
       "assets/logout-13d14ef6.css"
     ],
-    "file": "assets/logout-562763da.js",
+    "file": "assets/logout-20ebb313.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -580,7 +580,7 @@
     "css": [
       "assets/particles-f6e9213a.css"
     ],
-    "file": "assets/particles-771389d7.js",
+    "file": "assets/particles-a862bb92.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -595,7 +595,7 @@
     "css": [
       "assets/particlesCircles-eb0825f6.css"
     ],
-    "file": "assets/particlesCircles-fb98d663.js",
+    "file": "assets/particlesCircles-48758049.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -610,7 +610,7 @@
     "css": [
       "assets/ThemeToggle-f157373e.css"
     ],
-    "file": "assets/ThemeToggle-661c1cdb.js",
+    "file": "assets/ThemeToggle-92bcf049.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -625,7 +625,7 @@
     "css": [
       "assets/LayoutIndexPages-e471f310.css"
     ],
-    "file": "assets/LayoutIndexPages-c522960e.js",
+    "file": "assets/LayoutIndexPages-67eb1476.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -640,7 +640,7 @@
     "css": [
       "assets/LayoutIndexPlayer-39aedfa9.css"
     ],
-    "file": "assets/LayoutIndexPlayer-cb0fd4a2.js",
+    "file": "assets/LayoutIndexPlayer-8e193bee.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -655,7 +655,7 @@
     "css": [
       "assets/LayoutModalMobile-f5f333c9.css"
     ],
-    "file": "assets/LayoutModalMobile-1831405f.js",
+    "file": "assets/LayoutModalMobile-9b81e9a8.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -670,7 +670,7 @@
     "css": [
       "assets/LayoutPageAcess-3d09b16f.css"
     ],
-    "file": "assets/LayoutPageAcess-df589a9d.js",
+    "file": "assets/LayoutPageAcess-2cf57f92.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -685,7 +685,7 @@
     "css": [
       "assets/LayoutSubPages-a900a312.css"
     ],
-    "file": "assets/LayoutSubPages-82c024e4.js",
+    "file": "assets/LayoutSubPages-0772c652.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -700,7 +700,7 @@
     "css": [
       "assets/ConfirmDialog-4a140ca7.css"
     ],
-    "file": "assets/ConfirmDialog-837a8ad4.js",
+    "file": "assets/ConfirmDialog-ca69575d.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -715,7 +715,7 @@
     "css": [
       "assets/CreateBandModal-15eebb3a.css"
     ],
-    "file": "assets/CreateBandModal-110cfac1.js",
+    "file": "assets/CreateBandModal-713b65f2.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -730,7 +730,7 @@
     "css": [
       "assets/InfoBandModal-04daae23.css"
     ],
-    "file": "assets/InfoBandModal-89ef2eb0.js",
+    "file": "assets/InfoBandModal-cc380897.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -745,7 +745,7 @@
     "css": [
       "assets/ManageBandModal-601be104.css"
     ],
-    "file": "assets/ManageBandModal-bb237273.js",
+    "file": "assets/ManageBandModal-6874e801.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -760,7 +760,7 @@
     "css": [
       "assets/UserModal copy-6549a06f.css"
     ],
-    "file": "assets/UserModal copy-a385edcb.js",
+    "file": "assets/UserModal copy-864e9ba2.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -775,7 +775,7 @@
     "css": [
       "assets/UserModal-aae4773d.css"
     ],
-    "file": "assets/UserModal-679369ee.js",
+    "file": "assets/UserModal-a416b139.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -783,7 +783,7 @@
     "src": "resources/PagesVuejs/components/Modals/UserModal.vue"
   },
   "resources/PagesVuejs/components/Navs/ColorNav.vue": {
-    "file": "assets/ColorNav-c9a624e3.js",
+    "file": "assets/ColorNav-ace8d086.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -798,7 +798,7 @@
     "css": [
       "assets/NavBarDesktop-4ba14aec.css"
     ],
-    "file": "assets/NavBarDesktop-7c1c806a.js",
+    "file": "assets/NavBarDesktop-7bad740a.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -806,7 +806,7 @@
     "src": "resources/PagesVuejs/components/Navs/NavBarDesktop.vue"
   },
   "resources/PagesVuejs/components/Navs/NavBarMobile.vue": {
-    "file": "assets/NavBarMobile-bb625a47.js",
+    "file": "assets/NavBarMobile-b6a3d8f8.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -821,7 +821,7 @@
     "css": [
       "assets/NavBarPageAcess-22a12471.css"
     ],
-    "file": "assets/NavBarPageAcess-8ff699c7.js",
+    "file": "assets/NavBarPageAcess-c5c4802d.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -836,7 +836,7 @@
     "css": [
       "assets/NavBarPlayer-ec785b27.css"
     ],
-    "file": "assets/NavBarPlayer-2881883e.js",
+    "file": "assets/NavBarPlayer-99ba3319.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -851,7 +851,7 @@
     "css": [
       "assets/NavBarSubPage-b5435c22.css"
     ],
-    "file": "assets/NavBarSubPage-9d14d955.js",
+    "file": "assets/NavBarSubPage-8afd7cb1.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -866,7 +866,7 @@
     "css": [
       "assets/NavbarTop-4ca2ed74.css"
     ],
-    "file": "assets/NavbarTop-d6cf9615.js",
+    "file": "assets/NavbarTop-12f74c0c.js",
     "imports": [
       "resources/js/config/app.js"
     ],
@@ -874,7 +874,7 @@
     "src": "resources/PagesVuejs/components/Navs/NavbarTop.vue"
   },
   "resources/js/config/app.css": {
-    "file": "assets/app-74d83c34.css",
+    "file": "assets/app-18e1a02f.css",
     "src": "resources/js/config/app.css"
   },
   "resources/js/config/app.js": {
@@ -883,7 +883,7 @@
       "assets/bootstrap-icons-bb1de989.woff"
     ],
     "css": [
-      "assets/app-74d83c34.css"
+      "assets/app-18e1a02f.css"
     ],
     "dynamicImports": [
       "node_modules/workbox-window/build/workbox-window.prod.es5.mjs",
@@ -951,7 +951,7 @@
       "resources/PagesVuejs/components/Navs/NavBarSubPage.vue",
       "resources/PagesVuejs/components/Navs/NavbarTop.vue"
     ],
-    "file": "assets/app-cd01f053.js",
+    "file": "assets/app-86088ddc.js",
     "isEntry": true,
     "src": "resources/js/config/app.js"
   }

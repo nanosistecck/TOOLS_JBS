@@ -30,7 +30,7 @@
             try { saved = localStorage.getItem('tocare.theme'); } catch (e) {}
             var theme = saved === 'light' || saved === 'dark'
                 ? saved
-                : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                : 'light';
             document.documentElement.setAttribute('data-theme', theme);
             var meta = document.querySelector('meta[name="theme-color"]');
             if (meta) {

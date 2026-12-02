@@ -67,6 +67,14 @@ html[data-theme="dark"] {
     --on-accent: #0b1220;
 }
 
+/* Fundo e texto globais via tokens semânticos: sem isso o Bootstrap default
+   (branco/fundo claro) prevalece e o modo escuro deixa de valer fora das páginas
+   que já aplicam tokens (ex.: rodapé e shell). */
+body {
+    background-color: var(--surface);
+    color: var(--text);
+}
+
 .glass-panel {
     background: var(--surface-glass);
     border: 1px solid var(--border);

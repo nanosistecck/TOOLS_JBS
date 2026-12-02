@@ -3,12 +3,31 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
     <title>{{ config('site.title') }}</title>
     @include('partials.site-meta')
     <link rel="icon" type="image/svg+xml" href="/icons/tools-forms.svg">
     <link rel="manifest" href="{{ url('/manifest.webmanifest') }}">
+
+    <!-- Tema aplicado antes da hidratação para evitar flash de tela -->
+    <script>
+        (function () {
+            var saved = null;
+            try { saved = localStorage.getItem('tocare.theme'); } catch (e) {}
+            var theme = saved === 'light' || saved === 'dark'
+                ? saved
+                : 'light';
+            document.documentElement.setAttribute('data-theme', theme);
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) {
+                meta.setAttribute('content', theme === 'dark' ? '#0b1220' : '#ffffff');
+            }
+        })();
+    </script>
     <style>
         :root { color-scheme: light; --ink: #183348; --muted: #405b70; --paper: #f3f6f8; --line: #ccd7df; --accent: #075c90; }
+        /* Tema escuro via tokens semânticos, igual ao shell global (app.css). */
+        html[data-theme="dark"] { color-scheme: dark; --ink: #e8eef8; --muted: #a9b8cd; --paper: #0b1220; --line: rgba(166, 196, 235, 0.2); --accent: #7fb4ff; }
         * { box-sizing: border-box; }
         body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.65 'Segoe UI', sans-serif; }
         header, main, footer { max-width: 960px; margin: auto; padding: 24px; }
@@ -24,7 +43,8 @@
         section { margin-top: 40px; }
         h2 { font-size: 1.35rem; line-height: 1.3; }
         li { margin-block: 12px; }
-        .access { padding: 10px 22px; background: var(--accent); color: white; border-radius: 6px; text-decoration: none; font-weight: 600; }
+        .access { padding: 10px 22px; background: var(--accent); color: var(--paper); border-radius: 6px; text-decoration: none; font-weight: 600; }
+        html[data-theme="dark"] .access { background: var(--accent); color: var(--paper); }
         footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 1rem; }
         @media (max-width: 480px) { header, main, footer { padding-inline: 20px; } main { padding-top: 36px; } }
     </style>

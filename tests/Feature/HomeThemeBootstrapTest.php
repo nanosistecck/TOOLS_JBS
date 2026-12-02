@@ -17,6 +17,8 @@ class HomeThemeBootstrapTest extends TestCase
         $response->assertOk()
             ->assertSee('data-theme', false)
             ->assertSee('tocare.theme', false)
-            ->assertSee('prefers-color-scheme', false);
+            ->assertDontSee('prefers-color-scheme', false)
+            ->assertSee("saved === 'light' || saved === 'dark'", false)
+            ->assertSee(": 'light'", false);
     }
 }

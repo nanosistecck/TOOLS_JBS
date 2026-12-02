@@ -1,1 +1,0 @@
-import{_ as a,c as s,t,E as c,o as l}from"./app-cd01f053.js";const f={__name:"LogoInicial",props:{color:{type:String,default:"#ffffff"}},setup(o){return(e,_)=>(l(),s("div",{style:c({color:o.color||"#ffffff"}),class:"app-logo"},t(e.appName?"Tools Forms PRO":"Tools Forms"),5))}},n=a(f,[["__scopeId","data-v-f4b0daec"]]);export{n as default};

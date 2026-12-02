@@ -1,8 +1,8 @@
 import './bootstrap';
-import '../../css/app.css';
 import '../../scss/app.scss';
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.js";
+import '../../css/app.css';
 
 // Importa o CSS do SweetAlert2
 import 'sweetalert2/dist/sweetalert2.min.js';
