@@ -4,12 +4,24 @@ const navoffRepeat = {
 
 const documentos = { title: 'Documentos', route: 'documentos.historico', icon: 'description' };
 const modelos = { title: 'Modelos', route: 'documentos.modelos', icon: 'file_copy' };
+const administracao = {
+    title: 'Administração',
+    route: 'admin.usuarios.index',
+    icon: 'admin_panel_settings',
+    masterOnly: true,
+    match: 'admin.*',
+};
 
 const NavRouterIndex = [
     navoffRepeat.inicio,
     documentos,
     modelos,
+    administracao,
 ];
+
+// Itens restritos (masterOnly) só aparecem para o usuário master.
+const navIndexFor = (isMaster = false) =>
+    NavRouterIndex.filter((item) => !item.masterOnly || isMaster);
 
 
 const NavRouterSubPage = [
@@ -26,4 +38,4 @@ const NavRouterPlayer = [
     { title: 'Biblioteca', route: 'library.index', icon: 'library_music' },
 ];
 
-export { NavRouterIndex, NavRouterSubPage, NavRouterPlayer };
+export { NavRouterIndex, NavRouterSubPage, NavRouterPlayer, navIndexFor };
